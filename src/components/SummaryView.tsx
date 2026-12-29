@@ -165,14 +165,17 @@ export const SummaryView: React.FC<SummaryViewProps> = ({
         const pid = match[2].trim();
         const label = match[3].trim();
         nodes.push(
-          <button
+          <a
             key={`p-${keySeq++}`}
-            type="button"
+            href={`#person-${pid}`}
             className="inline-person-link"
-            onClick={() => onSelectPerson(pid)}
+            onClick={(e) => {
+              e.preventDefault();
+              onSelectPerson(pid);
+            }}
           >
             {label}
-          </button>
+          </a>
         );
       } else if (match[4]) {
         const sid = match[4].trim();
