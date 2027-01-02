@@ -3,7 +3,7 @@
     "title": "The Orr & Nguyen Family Chronicle",
     "subtitle": "An Archival Genealogy of Zachary Alan Orr",
     "rootPersonId": "zachary-alan-orr",
-    "generatedAt": "2027-01-02T07:46:24.285679+00:00",
+    "generatedAt": "2027-01-02T07:57:47.804155+00:00",
     "shardsLoaded": [
       "seed_core.json",
       "adams_york_marsh_creek_orr_wave19b.json",
@@ -208,10 +208,15 @@
       "maxGeneration": 14,
       "totalPeople": 1600,
       "directAncestors": 164,
+      "supportedDirectAncestors": 160,
+      "unprovenDirectAncestors": 4,
+      "verifiedDirectAncestors": 115,
+      "probableDirectAncestors": 45,
+      "hypothesizedDirectAncestors": 4,
       "collateralPeople": 1436,
-      "verifiedPeople": 1427,
-      "probablePeople": 161,
-      "hypothesizedPeople": 12,
+      "verifiedPeople": 1426,
+      "probablePeople": 158,
+      "hypothesizedPeople": 16,
       "gapPeople": 0,
       "pedigreeCollapseCount": 0,
       "totalArtifacts": 14410,
@@ -233,10 +238,15 @@
     "maxGeneration": 14,
     "totalPeople": 1600,
     "directAncestors": 164,
+    "supportedDirectAncestors": 160,
+    "unprovenDirectAncestors": 4,
+    "verifiedDirectAncestors": 115,
+    "probableDirectAncestors": 45,
+    "hypothesizedDirectAncestors": 4,
     "collateralPeople": 1436,
-    "verifiedPeople": 1427,
-    "probablePeople": 161,
-    "hypothesizedPeople": 12,
+    "verifiedPeople": 1426,
+    "probablePeople": 158,
+    "hypothesizedPeople": 16,
     "gapPeople": 0,
     "pedigreeCollapseCount": 0,
     "totalArtifacts": 3251,
@@ -684,8 +694,8 @@
         "mattie-jean-orr",
         "barbara-orr"
       ],
-      "summary": "Born March 22, 1905 in Danville, Illinois; WPA furniture craftsman in 1940, later industrial-truck machinist by 1950.",
-      "bio": "Born on March 22, 1905, in Danville, Vermilion County, Illinois, to Frank Orr and Mattie Lue Huffman, Ridgeway Ralph Orr married Margaret Pearl Duprey on August 25, 1924, and raised their family in Danville: Eleanor Mae (1926), an infant daughter Carol (died the day after birth around 1928), Roy Edwin Sr. (1930), Alan Ridgeway Sr. (1939), Mattie Jean ('Penny,' 1941), Barbara, and Larry. The April 18, 1940 census records him on N. Jackson St. working as a WPA furniture craftsman (287 dollars for 22 weeks in 1939). Six months later, his October 16, 1940 WWII draft card lists him as unemployed, 5 ft 6 in, 130 lbs, with a 'dislocated left hip.' By 1950 he was working as a machinist at an industrial-truck plant alongside his son Roy and two Gutterridge relatives. In May 1960 he survived an automobile crash near Cayuga, Indiana. Eight months after Margaret died in June 1969, Ridgeway died on February 7, 1970, and was buried beside her at Sunset Memorial Park.",
+      "summary": "Born March 22, 1905 in Danville, Illinois; recorded with his family in the 1940 census (occupation columns cropped off our image) and as an industrial-truck machinist by 1950.",
+      "bio": "Born on March 22, 1905, in Danville, Vermilion County, Illinois, to Frank Orr and Mattie Lue Huffman, Ridgeway Ralph Orr married Margaret Pearl Duprey on August 25, 1924, and raised their family in Danville: Eleanor Mae (1926), an infant daughter Carol (died the day after birth around 1928), Roy Edwin Sr. (1930), Alan Ridgeway Sr. (1939), Mattie Jean ('Penny,' 1941), Barbara, and Larry. The April 18, 1940 census records him and his family in Danville on Jackson (the address prefix, occupation, 1939 weeks/wage columns, and sample line are cropped off our image). Six months later, his October 16, 1940 WWII draft card lists him as unemployed, 5 ft 6 in, 130 lbs, with a 'dislocated left hip.' By 1950 he was working as a machinist at an industrial-truck plant alongside his son Roy and two Gutterridge relatives. In May 1960 he survived an automobile crash near Cayuga, Indiana. Eight months after Margaret died in June 1969, Ridgeway died on February 7, 1970, and was buried beside her at Sunset Memorial Park.",
       "sourceIds": [
         "src-upi-1960-cayuga-crash",
         "src-roy-edwin-orr-2006-obit",
@@ -3127,8 +3137,8 @@
       "deathPlaceId": "danville-vermilion-il",
       "living": false,
       "confidence": "probable",
-      "summary": "Fayette County, Ohio farmer who married Priscilla Ann Van Treese in Ross County in 1831 and relocated to Danville, Illinois by 1870.",
-      "bio": "James Orr was born circa 1809 in Fayette County, Ohio (identified in compiled county records as a son of Joseph Orr and Nancy Agnes McIlhany). On September 29, 1831, he married Priscilla Ann Van Treese in Ross County, Ohio. The couple was enumerated in Fayette County, Ohio in 1850 and 1860, and moved to Danville, Vermilion County, Illinois by the 1870 and 1880 censuses. He died circa 1880 in Danville. Wesley E. Pippenger (miller.html, citing Irwin/Orr/Biesen/Lenz records) states Adaline Orr was born March 18, 1839 in Indiana and married John Miller on June 21, 1857 in Fayette Co., OH before Wm. D. Woodruff, M.G., the same minister who married William W. Orr and Nancy Jane Webster on Oct 17, 1852. Pape #244304 notes Priscilla was widowed about 30 years in Dec 1908 ('W-?'30'), consistent with James dying circa 1878-1880. Do not conflate with James Orr (1808-1894) of Sidell, Vermilion Co., IL (Pape #226930, husband of Mary Ann #244302, father of WV-born Thomas Jefferson Orr #224264).",
+      "summary": "Probably the son of Joseph Orr and Nancy Agnes McIlhany. Fayette County, Ohio farmer who married Priscilla Ann Van Treese in Ross County in 1831 and relocated to Danville, Illinois by 1870.",
+      "bio": "James Orr was born circa 1809 in Fayette County, Ohio (probably the son of Joseph Orr and Nancy Agnes McIlhany). On September 29, 1831, he married Priscilla Ann Van Treese in Ross County, Ohio. The couple was enumerated in Fayette County, Ohio in 1850 and 1860, and moved to Danville, Vermilion County, Illinois by the 1870 and 1880 censuses. He died circa 1880 in Danville. Wesley E. Pippenger (miller.html, citing Irwin/Orr/Biesen/Lenz records) states Adaline Orr was born March 18, 1839 in Indiana and married John Miller on June 21, 1857 in Fayette Co., OH before Wm. D. Woodruff, M.G., the same minister who married William W. Orr and Nancy Jane Webster on Oct 17, 1852. Pape #244304 notes Priscilla was widowed about 30 years in Dec 1908 ('W-?'30'), consistent with James dying circa 1878-1880. Do not conflate with James Orr (1808-1894) of Sidell, Vermilion Co., IL (Pape #226930, husband of Mary Ann #244302, father of WV-born Thomas Jefferson Orr #224264).",
       "notes": "Batch 58 cz-cbvk P28-P29 & P31-P32 cite-only pointers (2027-01-02, DO_NOT_EMBED_COPYRIGHT_CITE_ONLY, artifactIds: []): Adair Co., KY probate 1818-1836 John Orr (#351 app. 1823) & Robert Orr (#352-#355, 1823-1830); deeds William Orr Sr. (#427), John Orr (#38), William Orr (#80); Harrison Co., OH ORR-SMITH cemetery (Green Twp S22 T10 R4); Bracken Co., KY probate William Woodward (#34-#38, #41) & James Reynolds (#10-#11). P31 pickaway.ohgenweb.org: 1838-03-24 Common Pleas Partition (88), Harvey Orr & wife Pencey vs. Widow & Heirs of James Smith dec'd (Yellow Bud, Survey 4721), plus 28 deduped 1800-1850 marriages (incl. Harvey Orr & Pency Smith 1834, 4 Orr, 11 Rogers/Rodgers, 5 Huffman, 2 Monroe, 2 Webster, Nancy McFeely 1847, Coorenda Tuttle 1822, William McFeeters 1832); Clermont Sun (Charles Orr 1892-03-09, William Orr 1895-03-06); Columbiana 1915 legacy registries. P32 hocking.ohgenweb.org: ORR, John Sen. will abstract (27 Mar 1833; son William exec., daughters Jane/Margaret/Sarah, sons Jackson/John; wit. W. Wallace, Meed Bowen). vn-12 W28: York WR O #1-32 (#11 Arthur Orr, #22 Wm Orr) & York P #148 (Richard Porter pat. Joseph Orr et al., H-60-122, D-3-51); 0 Jane/James Orr in York WR O #1-32.\n\nMarriage to Priscilla Ann Van Treese (29 Sep 1831 Ross Co., OH) verified in OHGenWeb index. Confirm William W. Orr (b. c. 1834) in 1850 census MX31-8G7 and confirm James Orr as heir of Joseph Orr (1782-1853) in Fayette Co. Will Bk 1. 1880 U.S. Census (Danville City, ED 211, p. 36, June 16, 1880, Dw. 326/Fam. 340, four pages from William W. Orr): James Orr (72, Blacksmith, OH/KY/KY), Priscilla A. (63, KY/KY/KY), and grandson Wm. Maxwell (9, IL/PA/OH). 1850 CENSUS LOCK (Dec. 2026): Wayne Twp., Fayette Co., OH (p. 91, leaf n185, Dw. 425, Aug. 1, 1850 - 2 dwellings after #128 Joseph Orr 68 VA in Union Twp. Dw. 423) enumerates William W. Orr (17, M, Laborer, OH) directly inside James (41, Blacksmith) and Percilla A. (37, KY)'s household, 100% VERIFYING the #32 William W. Orr -> #64/#65 parental bridge. James stays marked 'probable' solely to flag the remaining #64 -> #128 Joseph Orr hop pending the 1853 Fayette Co. will / 1864 Common Pleas heir list. Also shows Indiana stay c. 1839-1843 (James D. 8 IN, Joseph J. 7 IN). Alive June 16, 1880 (Danville ED 211 p. 36, Dw. 326, Col. 20 disabled '/'); combined with Priscilla's Dec. 1908 Pape #244304 ('W-?'30'), tightens death to aft. June 16, 1880 (c. 1880-1882). 1840 migration: absent from both 1840 Fayette and Ross Cos., OH, narrowing departure to Mar. 18, 1839 - June 1, 1840 (return by Jan. 1846). Zero 1870-1890 Pape cards in Vermilion Co.",
       "birthDate": "c. 1809",
       "birthPlaceLabel": "Wayne Township, Fayette County, Ohio",
@@ -3211,7 +3221,7 @@
       "living": false,
       "confidence": "verified",
       "summary": "Kentucky-born; may have been the daughter of Emanuel Vantrease and Magdalene Helmic. Married James Orr on September 29, 1831 in Ross County, Ohio before John Jenkins and died December 16, 1908 in Danville, Illinois.",
-      "bio": "Priscilla Ann Van Treese was born c. 1812-1813 in northern Kentucky; she may have been the daughter of Emanuel Vantrease (1788-1858) and his first wife Magdalene Helmic (died before December 24, 1821). Migrating to Ross County, Ohio with her family by 1829, she married James Orr on September 29, 1831 before John Jenkins (Ross County Marriage Register, p. 276) - a kinsman of Emanuel Vantrease's second wife Amelia Jenkins, third wife Mary Ann H. Jenkins, and 1838 Fayette County co-surety Isaac Jenkins. On August 16, 1834, James Orr and Priscilla his wife conveyed In-Lot No. 52 in Washington Court House, Fayette County, Ohio to Joseph Orr for 150 dollars (Fayette County Deed Book, p. 510; the deed uses no kinship wording). A Kentucky court order of November 8, 1859 lists Emanuel's daughter Priscilla as the wife of John R. Ayer, not James Orr. That may mean she was a different Priscilla, so this link is in doubt and we are checking it. She raised eleven children with James Orr across Fayette County, Ohio and Vermilion County, Illinois, dying in Danville on December 16, 1908.",
+      "bio": "Priscilla Ann Van Treese was born c. 1812-1813 in northern Kentucky; she may have been the daughter of Emanuel Vantrease (1788-1858) and his first wife Magdalene Helmic (died before December 24, 1821). Migrating to Ross County, Ohio with her family by 1829, she married James Orr on September 29, 1831 before John Jenkins (Ross County Marriage Register, p. 276) - a kinsman of Emanuel Vantrease's second wife Amelia Jenkins, third wife Mary Ann H. Jenkins, and 1838 Fayette County co-surety Isaac Jenkins. On August 16, 1834, James Orr and Priscilla his wife conveyed In-Lot No. 52 in Washington Court House, Fayette County, Ohio to Joseph Orr for 150 dollars (Fayette County Deed Book, p. 510; the deed uses no kinship wording). We are not sure who her father was. Emanuel Vantrease lived in the same two Ohio counties and had a daughter Priscilla, but a Kentucky court order of 1859 names that daughter's husband as John R. Ayer, not James Orr. The same page appears to misspell two other sons-in-law, so it may be a clerk's mistake, or she may be a different Priscilla. She raised eleven children with James Orr across Fayette County, Ohio and Vermilion County, Illinois, dying in Danville on December 16, 1908.",
       "notes": "Batch 58 QA-B58-04 pixel correction (2027-01-02): High-res review of b40_larue_ky_order_p164_1859_emanuel_vantreese_17_heirs_revivor.webp (LaRue Co., KY Order Book pp. 164-165, 1859-11-08) confirms case caption is 'Andrew G. Sellman Plff Against Emanuel Vantreese Deft' (Equity, NOT William S. Miller), and verbatim p. 165 reads (1) 'George Widener & Mary his wife late Vantreese', (2) 'William Teal & Phebe Teal his wife late Vantreese', (3) 'Joseph R. Rupey and Ruth his wife late Vantreese', (4) 'John R. Ayer and Priscilla his wife late Vantreese' (4th of 17, NOT 3rd, and NOT 'Precilla Ayer & John R Ayer her husband'). Legacy archival record shard 'PARENTS UNPROVEN' paragraph is superseded by Batch 40 probable linkage pending loose receipt/quitclaim. PARENTS UNPROVEN: Do NOT wire Priscilla Ann Van Treese to Johann Frederick Verdries (1747-1817, Verdries-3) until a primary Mason/Fleming Co., KY record proves which son (e.g., James Frederick VanTrease 1776-1836 or Emanuel Verdries 1788-1858) was her father. ANTI-CONFLATION: Exclude Diehl-129 / Kreischer / Esch / Hertz Palatinate line - Angelica Elizabeth Diehl married Johann Valentin Felt Vertries (Vertries-1, 1720-1772), a brother of Verdries-1, not a direct line ancestor. 1889 Vermilion Album (p. 651) confirms Lawrence & Mary Ann (Van Treese) Dye (proven heirs in the 1836 Fleming Co., KY deeds of James Frederick Van Trease Jr.) also migrated to Vermilion Co., IL, proving cluster overlap. However, Priscilla (b. c. 1813) is not listed among James Frederick's standard 9 children (Nancy, Sarah Keziah, Margaret, Mary Ann, Pamela, Silas, Lucinda Alice, Matilda, Susannah), so parents remain unlinked pending primary KY deed/probate proof. Probable parents Emanuel Joseph VanTrease (1788-1858, in Ohio by Sept. 1829 per Fleming Co., KY heirs' deed) and Magdalene Helmic remain unlinked pending Emanuel's 1858 Ross Co., OH estate packet or marriage proof. Frederick Vantreese Jr. is excluded by the December 23, 1836 Fleming Co., KY Deed Book U, p. 17 heirs' deed (cited via secondary abstracts). 1880 U.S. Census (Danville City, ED 211, p. 36, June 16, 1880): Priscilla A. Orr (63, KY/KY/KY) with husband James Orr (72, blacksmith) and grandson Wm. Maxwell (9). 1870 Georgetown Twp., Vermilion Co., IL (p. 7, Dw. 47): Jas. Orr (61, OH) and Ann (56, KY) with Laura (17) and John (14). 1900 Danville (ED 74, Sh. 5A): Priscila Orr (Feb. 1811, 88, Wd, 11/8, KY/KY/OH, 'Pensioner 1812'). Checked NARA M313 Reel 71 (0 James Orr with widow Priscilla) and the Jan. 1, 1883 Vermilion Co. roll (0 Orr/VanTreese), so any 1900 pension was granted post-1883 (likely a Civil War dependent mother's pension or enumerator slip). Hold father link null. Strongest candidate Emanuel Vantrease (1788-1858): Fayette Co. Minute Book p. 347 (Oct. 27, 1838, earlyminutebooks00daug, cite-only) pairs Emanuel Ventrees (security) with #128 Joseph Orr (appraiser) on William Snodgrass's estate. Ross Co., OH index lists Emanuel Vantrees m. Mary Ann H. Jenkins June 2, 1835 (not 1836). 1850 Wayne Twp., Fayette Co., OH (Dw. 425, n185) proves #32 William W. Orr (17) plus 8 siblings (9 + 2 post-1850 children Laura Dell & John = 11 born, matching her 1900 11/8 parity if L19 Jacob E. 2 M is a slip for Sarah E. b. Apr. 11, 1848). Promoted to verified as #32's mother (parents remain open). 1900-1915 parity lock (7+1=8 living on June 1, 1900): 7 proven post-1900 children (William W. d. 1902, Adaline d. 1905, Sarah E. d. 1915, Joseph J. d. 1916, Emily Jane d. c. 1927, Lorenzo Dow d. 1930, Laura Dell alive July 1915). Of {Nancy, Mary, James D./L., John}, exactly 3 died before June 1, 1900 and exactly 1 died between June 2, 1900 and July 25, 1915. Cross-note (parent link remains open pending primary KDLA/courthouse microfilm): Emanuel Joseph VanTrease (1788-1858) married Magdalene Helmic in KY c. 1812 (matching Priscilla's birth window), moved to Ross Co., OH by 1829, executed an 1834 Fleming Co., KY follow-up deed, stood 1838 Fayette Co. surety with Joseph Orr, and has an alternate Mar. 8, 1858 death jurisdiction in LaRue Co., KY.\n\nBatch 40/65 note (link in doubt, under review): A Kentucky court order of November 8, 1859 lists Emanuel's daughter Priscilla as the wife of John R. Ayer, not James Orr. That may mean she was a different Priscilla, so this link is in doubt and we are checking it. LaRue County, Kentucky Court Order Book, 8 November 1859, pp. 164-165 (Andrew G. Sellman Plff Against Emanuel Vantreese Deft, Equity) enumerates seventeen surviving children of Emanuel Vantreese verbatim on p. 165: (1) 'George Widener & Mary his wife late Vantreese' (married 5 Jan 1848 in Ohio), (2) 'William Teal & Phebe Teal his wife late Vantreese', (3) 'Joseph R. Rupey and Ruth his wife late Vantreese', and (4) 'John R. Ayer and Priscilla his wife late Vantreese' (4th of 17). A loose LaRue County receipt or Ohio/Illinois quitclaim signed 'James & Priscilla Orr' is needed to resolve whether this is the same Priscilla.",
       "birthDate": "c. 1813",
       "birthPlaceLabel": "Mason County, Kentucky",
@@ -4339,8 +4349,8 @@
       "childrenIds": [
         "james-orr-1809"
       ],
-      "summary": "Union Township, Fayette County, OH pioneer farmer documented in Putnam (1872) and Fayette Co. Chancery Court Minute Books (earlyminutebooks00daug) serving as estate appraiser directly beside surety Emanuel Ventrees (Van Treese) in the William Snodgrass estate and beside administrator James B. Webster.",
-      "bio": "Joseph Orr was born May 2, 1782 in Berkeley County, Virginia (now West Virginia), son of James Orr and Eleanor Park. On June 25, 1803, he married Nancy Agnes McIlhany in Cynthiana, Harrison County, Kentucky (Marriage File #361). Serving in the War of 1812, he settled in Union Township, Fayette County, Ohio, where Dills (1881, p. 463) records him as an early pioneer farmer alongside Brice Webster and Samuel Webster and as a road supervisor appointed in 1834. Allen (1914) notes that the last copper still in Fayette County operated for years on Joseph Orr's farm before being sold to J. W. Heagler and shipped to Columbus in 1849. Joseph died March 26, 1853. Rankin & Robinson's Fayette County Chancery and Common Pleas Court Records (June Term 1864, p. 550, cited via WikiTree Orr-2213) gives Joseph Orr's death date as April 1, 1853 (versus March 26, 1853 in other family records). WikiTree's child list omits James Orr (1809-1880); direct inspection of the printed 1864 court abstract is needed to confirm whether James appears among the heirs. Perrin (1882, Bourbon/Scott/Harrison/Nicholas Cos., KY) returned 0 hits for Joseph/James/Jane Orr, McIlhany, Van Treese, Brice, or Webster. Ardery (1926) notes unrelated Elizabeth Orr (dau. of John Breckenridge, 1824) and Mary Orr Wason (Franklin Co., PA), excluded as anti-conflations.\n\nWar of 1812 roster audit (*Roster of Ohio Soldiers in the War of 1812*, 1916, pp. 75-76 / leaf n80 (p. 75) and n81 (p. 76)): **two `Joseph Orr` entries** appear in the Ross County area (early Fayette Co. men formed from Ross in 1810 frequently appear under 'Probably from Ross County'). First, in **Capt. Conrad Flesher's Company** (July 28 - Sept 5, 1813 and Mar 12 - Apr 10, 1814), **`Orr, Joseph`** (p. 76) served **in the exact same company as `Corp. Robert McElhiny`** (p. 75). Second, **`Orr, Joseph`** served in **Capt. James Kinsen's Company** (county unknown, July 27 - Aug 16, 1813, p. 76). Neighboring Ross Co. rolls list `Tanquary, William` and `Orr, Zebulon` (Capt. Caleb Odle's Co., p. 49) and `Layman, Barnet` beside `McElheny, Robert` (Capt. Samuel L. Jones' Co., p. 49). Treated as a likely match until his service or bounty-land file is reviewed. Zero `Joseph Orr` hits appear in the 1891 Kentucky War of 1812 Adjutant General report. His 1853 will, which could name his children, has not been read yet.",
+      "summary": "Probably the son of James Orr and Eleanor Park.",
+      "bio": "Joseph Orr was born May 2, 1782 in Berkeley County, Virginia (now West Virginia), probably the son of James Orr and Eleanor Park. On June 25, 1803, he married Nancy Agnes McIlhany in Cynthiana, Harrison County, Kentucky (Marriage File #361). Serving in the War of 1812, he settled in Union Township, Fayette County, Ohio, where Dills (1881, p. 463) records him as an early pioneer farmer alongside Brice Webster and Samuel Webster and as a road supervisor appointed in 1834. Allen (1914) notes that the last copper still in Fayette County operated for years on Joseph Orr's farm before being sold to J. W. Heagler and shipped to Columbus in 1849. Joseph died March 26, 1853. Rankin & Robinson's Fayette County Chancery and Common Pleas Court Records (June Term 1864, p. 550, cited via WikiTree Orr-2213) gives Joseph Orr's death date as April 1, 1853 (versus March 26, 1853 in other family records). WikiTree's child list omits James Orr (1809-1880); direct inspection of the printed 1864 court abstract is needed to confirm whether James appears among the heirs. Perrin (1882, Bourbon/Scott/Harrison/Nicholas Cos., KY) returned 0 hits for Joseph/James/Jane Orr, McIlhany, Van Treese, Brice, or Webster. Ardery (1926) notes unrelated Elizabeth Orr (dau. of John Breckenridge, 1824) and Mary Orr Wason (Franklin Co., PA), excluded as anti-conflations.\n\nWar of 1812 roster audit (*Roster of Ohio Soldiers in the War of 1812*, 1916, pp. 75-76 / leaf n80 (p. 75) and n81 (p. 76)): **two `Joseph Orr` entries** appear in the Ross County area (early Fayette Co. men formed from Ross in 1810 frequently appear under 'Probably from Ross County'). First, in **Capt. Conrad Flesher's Company** (July 28 - Sept 5, 1813 and Mar 12 - Apr 10, 1814), **`Orr, Joseph`** (p. 76) served **in the exact same company as `Corp. Robert McElhiny`** (p. 75). Second, **`Orr, Joseph`** served in **Capt. James Kinsen's Company** (county unknown, July 27 - Aug 16, 1813, p. 76). Neighboring Ross Co. rolls list `Tanquary, William` and `Orr, Zebulon` (Capt. Caleb Odle's Co., p. 49) and `Layman, Barnet` beside `McElheny, Robert` (Capt. Samuel L. Jones' Co., p. 49). Treated as a likely match until his service or bounty-land file is reviewed. Zero `Joseph Orr` hits appear in the 1891 Kentucky War of 1812 Adjutant General report. His 1853 will, which could name his children, has not been read yet.",
       "externalIds": {
         "wikitree": "Orr-2213"
       },
@@ -4432,8 +4442,8 @@
       "deathPlaceId": "washington-ch-fayette-oh",
       "living": false,
       "confidence": "probable",
-      "summary": "Daughter of Revolutionary War POW Felix McIlhany; married Joseph Orr in Harrison County, Kentucky in 1803.",
-      "bio": "Nancy Agnes McIlhany was born May 2, 1787 in Hopewell Township, Bedford County, Pennsylvania, daughter of Corporal Felix McIlhany and Jane Orr. She married Joseph Orr on June 25, 1803 in Cynthiana, Harrison County, Kentucky (recorded as Agness Mcelhaney, File #361), and raised eleven children in Kentucky and Fayette County, Ohio. She died August 29, 1849 in Washington Court House, Ohio. A published abstract records the marriage of Joseph Orr and 'Agness McIlheny' on June 25, 1803, in Harrison County, Kentucky. An Ohio DAR roster, citing a Fayette County chancery court case about Felix McIlhany's estate, lists 'Nancy m Joseph Orr' among his children. We have not yet seen the court record itself.",
+      "summary": "Probably the daughter of Felix McIlhany; married Joseph Orr in Harrison County, Kentucky in 1803.",
+      "bio": "Nancy Agnes McIlhany was born May 2, 1787 in Hopewell Township, Bedford County, Pennsylvania, probably the daughter of Felix McIlhany and Jane Orr. She married Joseph Orr on June 25, 1803 in Cynthiana, Harrison County, Kentucky (recorded as Agness Mcelhaney, File #361), and raised eleven children in Kentucky and Fayette County, Ohio. She died August 29, 1849 in Washington Court House, Ohio. A published abstract records the marriage of Joseph Orr and 'Agness McIlheny' on June 25, 1803, in Harrison County, Kentucky. An Ohio DAR roster, citing a Fayette County chancery court case about Felix McIlhany's estate, lists 'Nancy m Joseph Orr' among his children. We have not yet seen the court record itself.",
       "middleName": "Agnes",
       "marriedSurname": "Orr",
       "birthDate": "1787-05-02",
@@ -4468,7 +4478,7 @@
       "branch": "paternal-orr",
       "quadrant": 0,
       "living": false,
-      "confidence": "probable",
+      "confidence": "hypothesized",
       "birthDate": "1788-09-17",
       "birthYear": 1788,
       "birthPlaceId": "allegheny-county-pa",
@@ -4496,8 +4506,8 @@
         "overton-g-vantrease-1837",
         "vienna-vantrease-1843"
       ],
-      "summary": "Court-proven son of Johann Frederick VanTrease Sr. of Fleming County, Kentucky (1817 will & Mason County Chancery revivor); migrated to Ross and Fayette Counties, Ohio alongside Joseph and James Orr before dying March 8, 1858 in LaRue County, Kentucky, where the November 8, 1859 Order Book (p. 164) names all seventeen surviving children.",
-      "bio": "Born September 17, 1788 on the western Pennsylvania frontier and raised in Bedford County, Pennsylvania and Fleming County, Kentucky, Emanuel Vantrease served with his older brother Frederick Jr. as surety on administrator James Patton's 1,000 dollar bond in November 1817 after their mother Keziah relinquished administration under his father Johann Frederick VanTrease Sr.'s will (Fleming County Will Book B, p. 59; Order Book p. 122; Mason County Chancery revivor c. 1818). After his first marriage to Magdalene Helmic (c. 1812-1821 in Kentucky), he married second Amelia Jenkins in Mason County, Kentucky on December 24, 1821, moved to Ross County, Ohio by September 1829 (where Priscilla Vantreese married James Orr before kinsman John Jenkins on September 29, 1831, and where Emanuel married third Mary Ann H. Jenkins on June 2, 1835), and farmed and kept store in Union and Concord Townships, Fayette County, Ohio (standing 200-dollar probate surety alongside Joseph Orr and Isaac Jenkins in October 1838 and executing his December 8, 1847 Fayette County release on Deed Book p. 466). Following Mary Ann's death in 1855, Emanuel died in LaRue County, Kentucky on March 8, 1858; on November 8, 1859, LaRue County Court Order Book pp. 164-165 (caption: Andrew G. Sellman Plff Against Emanuel Vantreese Deft, Equity) revived suit against all seventeen surviving children across his three marriages; verbatim p. 165 lists (1) 'George Widener & Mary his wife late Vantreese' (married January 5, 1848 in Ohio), (2) 'William Teal & Phebe Teal his wife late Vantreese', (3) 'Joseph R. Rupey and Ruth his wife late Vantreese', and (4) 'John R. Ayer and Priscilla his wife late Vantreese' (4th of 17), followed by 9 Vantreese heirs (John, Daniel, Solomon, Isadore, Jemima, Vienna, Martha Jane, Joseph, Charlotte) and 4 KY residents (Overton, Joseph Spencer & Drucilla, Naoma, Christena). A Kentucky court order of November 8, 1859 lists Emanuel's daughter Priscilla as the wife of John R. Ayer, not James Orr. That may mean she was a different Priscilla, so this link is in doubt and we are checking it.",
+      "summary": "Court-proven son of Johann Frederick VanTrease Sr. of Fleming County, Kentucky (1817 will & Mason County Chancery revivor); migrated to Ross and Fayette Counties, Ohio alongside Joseph and James Orr before dying March 8, 1858 in LaRue County, Kentucky, where the November 8, 1859 Order Book (p. 164) names all seventeen surviving children. His link to Priscilla Orr is unproven.",
+      "bio": "Born September 17, 1788 on the western Pennsylvania frontier and raised in Bedford County, Pennsylvania and Fleming County, Kentucky, Emanuel Vantrease served with his older brother Frederick Jr. as surety on administrator James Patton's 1,000 dollar bond in November 1817 after their mother Keziah relinquished administration under his father Johann Frederick VanTrease Sr.'s will (Fleming County Will Book B, p. 59; Order Book p. 122; Mason County Chancery revivor c. 1818). After his first marriage to Magdalene Helmic (c. 1812-1821 in Kentucky), he married second Amelia Jenkins in Mason County, Kentucky on December 24, 1821, moved to Ross County, Ohio by September 1829 (where Priscilla Vantreese married James Orr before kinsman John Jenkins on September 29, 1831, and where Emanuel married third Mary Ann H. Jenkins on June 2, 1835), and farmed and kept store in Union and Concord Townships, Fayette County, Ohio (standing 200-dollar probate surety alongside Joseph Orr and Isaac Jenkins in October 1838 and executing his December 8, 1847 Fayette County release on Deed Book p. 466). Following Mary Ann's death in 1855, Emanuel died in LaRue County, Kentucky on March 8, 1858; on November 8, 1859, LaRue County Court Order Book pp. 164-165 (caption: Andrew G. Sellman Plff Against Emanuel Vantreese Deft, Equity) revived suit against all seventeen surviving children across his three marriages; verbatim p. 165 lists (1) 'George Widener & Mary his wife late Vantreese' (married January 5, 1848 in Ohio), (2) 'William Teal & Phebe Teal his wife late Vantreese', (3) 'Joseph R. Rupey and Ruth his wife late Vantreese', and (4) 'John R. Ayer and Priscilla his wife late Vantreese' (4th of 17), followed by 9 Vantreese heirs (John, Daniel, Solomon, Isadore, Jemima, Vienna, Martha Jane, Joseph, Charlotte) and 4 KY residents (Overton, Joseph Spencer & Drucilla, Naoma, Christena). An 1859 Kentucky court order names his daughter Priscilla as wife of John R. Ayer, not James Orr. It may be a clerk's mistake or a different Priscilla, so the link to Priscilla Orr is unproven.",
       "externalIds": {
         "wikitree": "Verdries-6"
       },
@@ -4571,7 +4581,7 @@
       "childrenIds": [
         "priscilla-ann-van-treese-1813"
       ],
-      "confidence": "probable",
+      "confidence": "hypothesized",
       "branchGroup": "orr_vantreese",
       "summary": "First wife of Emanuel Vantrease (married c. 1811-1812 in Kentucky; died before his December 24, 1821 Mason County remarriage to Amelia Jenkins) and probable mother of his pre-1821 children including Priscilla Ann (Van Treese) Orr. Neither her given name Magdalene nor her maiden name Helmic appears in any record we have seen.",
       "bio": "First wife of Emanuel Vantrease (married c. 1811-1812 in Kentucky; died before his December 24, 1821 Mason County remarriage to Amelia Jenkins) and probable mother of his earliest children (born c. 1812-1820, including Priscilla Ann Van Treese, Mary Van Treese Widener, and John Vantrease). Her name may have been Magdalene Helmic, but neither name appears in any record we have seen.",
@@ -5451,8 +5461,8 @@
         "art-b61-p36-summers-p500-botetourt-walker",
         "art-b61-p36-summers-p929-montg-walker"
       ],
-      "summary": "Verified Sheriff of Monroe County, Virginia (1831-1833) per Oren F. Morton (1916), A History of Monroe County, West Virginia, naming deputies Oliver Beirne Jr., Newton E. Keenan, and William Adair.",
-      "bio": "Born around 1764 in Botetourt County, Virginia, to Ulster-born patriot William Walker, George Walker married Mary Adams on February 17, 1789, in Montgomery County, Virginia (surety Isaac Snodgrass, same day as Robert Snodgrass and Nancy Adams). Following Mary's death around 1799, he married Clorinda Woods and settled on Indian Creek in Monroe County, Virginia, where he served as Sheriff from 1831 to 1833 (Morton 1916, p. 467; deputies Oliver Beirne Jr., Newton E. Keenan, William Adair). Moving west to Fall Creek Township, Madison County, Indiana - the same township where Isaac Busby Sr. settled - he died August 19, 1835, and was buried in Grovelawn Cemetery. Summers (1929), Annals of Southwest Virginia, Botetourt Co. Court p. 419 (early 1787) recommends a George Walker as Lieut. in Capt. Henry Walker's company, and pp. 471 and 478 (1797-1798) license a George Walker to keep an ordinary; disambiguate carefully against contemporary Col. George Walker (c. 1753-1839) of Craig's/Sinking Creek. Note also Morton (1916, p. 414) places an Andrew Walker of Botetourt at the mouth of Hans Creek in 1806 (buying Matthew and Elizabeth Creed's tract), adjacent to the McNeer homestead. A court case names their son as Clayton Walker. We believe he is C. Harper Walker, but no record yet says so.",
+      "summary": "Probably the son of William Walker.",
+      "bio": "Born around 1764 in Botetourt County, Virginia, probably the son of Ulster-born patriot William Walker, George Walker married Mary Adams on February 17, 1789, in Montgomery County, Virginia (surety Isaac Snodgrass, same day as Robert Snodgrass and Nancy Adams). Following Mary's death around 1799, he married Clorinda Woods and settled on Indian Creek in Monroe County, Virginia, where he served as Sheriff from 1831 to 1833 (Morton 1916, p. 467; deputies Oliver Beirne Jr., Newton E. Keenan, William Adair). Moving west to Fall Creek Township, Madison County, Indiana - the same township where Isaac Busby Sr. settled - he died August 19, 1835, and was buried in Grovelawn Cemetery. Summers (1929), Annals of Southwest Virginia, Botetourt Co. Court p. 419 (early 1787) recommends a George Walker as Lieut. in Capt. Henry Walker's company, and pp. 471 and 478 (1797-1798) license a George Walker to keep an ordinary; disambiguate carefully against contemporary Col. George Walker (c. 1753-1839) of Craig's/Sinking Creek. Note also Morton (1916, p. 414) places an Andrew Walker of Botetourt at the mouth of Hans Creek in 1806 (buying Matthew and Elizabeth Creed's tract), adjacent to the McNeer homestead. A court case names their son as Clayton Walker. We believe he is C. Harper Walker, but no record yet says so.",
       "birthDate": "c. 1764",
       "birthPlaceLabel": "Botetourt County, Virginia",
       "deathDate": "19 Aug 1835",
@@ -6549,7 +6559,7 @@
       "branch": "paternal-orr",
       "quadrant": 0,
       "living": false,
-      "confidence": "verified",
+      "confidence": "hypothesized",
       "birthDate": "c. 1747",
       "birthYear": 1747,
       "birthPlaceId": "baltimore-county-md",
@@ -6567,8 +6577,8 @@
         "emanuel-vantrease-1788",
         "frederick-vantreese-c1776"
       ],
-      "summary": "Youghiogheny River warrantee ('Crooked Bottom', Turkeyfoot Township, Bedford County, PA, 1787-1793) and Fleming County, Kentucky landowner whose 1817 will (Will Book B, p. 59), November 1817 administration order (Order Book p. 122), and c. 1818 Mason County Chancery revivor prove his five children including son Emanuel Vantrease.",
-      "bio": "Johann Frederick VanTrease Sr. warranted the 138.5-acre 'Crooked Bottom' tract on the Youghiogheny River bend in Turkeyfoot Township, Bedford (later Somerset) County, Pennsylvania in 1787 (surveyed April 5, 1788, patented August 26, 1793, Survey Book A-31, pp. 64-64v) and appeared five lines below Nicolas Helmick on the 1790 Bedford County census before migrating down the Ohio River to Mill Creek in Fleming County, Kentucky (purchasing 63.5 acres from Peter Hysong on September 24, 1803). His will of August 28, 1817 (proved November 3, 1817, Fleming County Will Book B, p. 59) left all property to his wife Keziah for life, then equally divided among his five children (Dorothy, Elizabeth, Frederick, Emanuel and Rachel) and Dorothy's eldest son Lewis, naming William Summers Junr and Micheal Summers executors (who refused to serve). In November 1817 Keziah relinquished her right of administration, and the court appointed James Patton administrator with the will annexed on a 1,000 dollar bond, with Frederick and Emanuel Vantrease as his sureties (Order Book p. 122). A c. 1818 Mason County, Kentucky Circuit Court Chancery Bill of Revivor (Bodley & Hughes vs. Austin's heirs) names his widow Keziah and five heirs: Dolly Gimble (late Dolly Vantrees), Frederick Vantrees, Mesheck Browning and Elizabeth his wife, Emanuel Vantrees, and Allen Casky and Rachel his wife.",
+      "summary": "Youghiogheny River warrantee ('Crooked Bottom', Turkeyfoot Township, Bedford County, PA, 1787-1793) and Fleming County, Kentucky landowner whose 1817 will (Will Book B, p. 59), November 1817 administration order (Order Book p. 122), and c. 1818 Mason County Chancery revivor prove his five children including son Emanuel Vantrease. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
+      "bio": "Johann Frederick VanTrease Sr. warranted the 138.5-acre 'Crooked Bottom' tract on the Youghiogheny River bend in Turkeyfoot Township, Bedford (later Somerset) County, Pennsylvania in 1787 (surveyed April 5, 1788, patented August 26, 1793, Survey Book A-31, pp. 64-64v) and appeared five lines below Nicolas Helmick on the 1790 Bedford County census before migrating down the Ohio River to Mill Creek in Fleming County, Kentucky (purchasing 63.5 acres from Peter Hysong on September 24, 1803). His will of August 28, 1817 (proved November 3, 1817, Fleming County Will Book B, p. 59) left all property to his wife Keziah for life, then equally divided among his five children (Dorothy, Elizabeth, Frederick, Emanuel and Rachel) and Dorothy's eldest son Lewis, naming William Summers Junr and Micheal Summers executors (who refused to serve). In November 1817 Keziah relinquished her right of administration, and the court appointed James Patton administrator with the will annexed on a 1,000 dollar bond, with Frederick and Emanuel Vantrease as his sureties (Order Book p. 122). A c. 1818 Mason County, Kentucky Circuit Court Chancery Bill of Revivor (Bodley & Hughes vs. Austin's heirs) names his widow Keziah and five heirs: Dolly Gimble (late Dolly Vantrees), Frederick Vantrees, Mesheck Browning and Elizabeth his wife, Emanuel Vantrees, and Allen Casky and Rachel his wife. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
       "sourceIds": [
         "src-bt40-vantrease-orr-ky-oh-probate-deeds-1817-1859",
         "src-bt44-middletown-fhl13934-verdriess-1746",
@@ -6654,10 +6664,10 @@
         "emanuel-vantrease-1788",
         "frederick-vantreese-c1776"
       ],
-      "confidence": "probable",
+      "confidence": "hypothesized",
       "branchGroup": "orr_vantreese",
-      "summary": "Surviving wife of Johann Frederick VanTrease Sr. in Fleming County, Kentucky (named 'my beloved wife Keziah' in his August 28, 1817 will; relinquished administration in November 1817) and probable mother of Emanuel Vantrease. Her maiden name may not have been Jones; we have not found a record that says so.",
-      "bio": "Keziah was the wife of Johann Frederick VanTrease Sr. across his Fleming County, Kentucky years. Frederick's will of August 28, 1817 left her all his property for life, then to be divided among his five children, Dorothy, Elizabeth, Frederick, Emanuel and Rachel, and Dorothy's eldest son Lewis. In November 1817 she gave up her right to administer the estate, and the court appointed James Patton, with Frederick and Emanuel Vantrease as his sureties on a 1,000 dollar bond. She headed her Fleming County household in 1820. Her maiden name may have been Jones, but we have not found a record that says so.",
+      "summary": "Surviving wife of Johann Frederick VanTrease Sr. in Fleming County, Kentucky (named 'my beloved wife Keziah' in his August 28, 1817 will; relinquished administration in November 1817) and probable mother of Emanuel Vantrease. Her maiden name may have been Jones, but we have not found a record that says so. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
+      "bio": "Keziah was the wife of Johann Frederick VanTrease Sr. across his Fleming County, Kentucky years. Frederick's will of August 28, 1817 left her all his property for life, then to be divided among his five children, Dorothy, Elizabeth, Frederick, Emanuel and Rachel, and Dorothy's eldest son Lewis. In November 1817 she gave up her right to administer the estate, and the court appointed James Patton, with Frederick and Emanuel Vantrease as his sureties on a 1,000 dollar bond. She headed her Fleming County household in 1820. Her maiden name may have been Jones, but we have not found a record that says so. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
       "notes": "Promoted to direct ancestor #261 (probable confidence, Batch 40): Named as surviving wife 'my beloved wife Keziah' in Johann Frederick VanTrease Sr.'s August 28, 1817 Fleming County will (Will Book B, p. 59); relinquished right of administration in November 1817 (Order Book p. 122), when James Patton was appointed administrator with the will annexed on a 1,000 dollar bond with Frederick and Emanuel Vantrease as sureties. Maiden surname Jones and maternity of all five 1774-1790 children (plus reported September 9, 1821 Fleming County remarriage bond to John Waggoner) kept at probable pending primary marriage or dower proof. Batch 47 anti-conflation & county fix (2027-01-01): Separates younger Keziah VanTrease Lamar (b. Aug. 1, 1803 KY, d. Apr. 30, 1893 IL) from elder #261; confirms Fleming Co., KY WB B:58-59 jurisdiction (not Hardin Co.). Batch 51 Jillson KY Land Grants (2027-01-01): DV #1,093 Willard Rouse Jillson, The Kentucky Land Grants (Filson Club Pub. No. 33, 1925, ~150,000 grants).",
       "sourceIds": [
         "src-colonial-pa-md-va-ia-wave11",
@@ -9199,8 +9209,8 @@
       ],
       "birthPlaceId": "harford-county-md",
       "deathPlaceId": "harford-county-md",
-      "summary": "Son of immigrant Peter Bond. A 1733 Maryland land commission states his age as 48 (b. c. 1685); his 1739 estate administration explicitly names son-in-law Thomas Johnson among his heirs.",
-      "bio": "**William Bond** (born about 1685; died intestate before June 6, 1739) was a son of **Peter Bond** and **Alice Unknown**, named as underage in Peter's 1704 will. A **1733 Maryland land commission** (*Maryland Historical Magazine* Vol. 16, p. 222) recorded his age as **48**, establishing his approximate birth year of **1685**.\n\nHe married **Mary Westbury**, whose death on **October 17, 1732** is entered in *St. John's Parish Register* (p. 41, image 349). In 1750, his heirs held *Addition* (50 ac.), *Buck Range* (148 ac.), *Laurence's Pasture* (150 ac.), and *Hannah's Delight* (196 ac.). Administration bond posted **June 6, 1739** explicitly names **\"Son-in-law Thomas Johnson\"** alongside daughters Sarah Love, Ann Bond, and the wives of John Rigdon and William Andrew.",
+      "summary": "Probably the son of immigrant Peter Bond. A 1733 Maryland land commission states a William Bond's age as 48 (b. c. 1685); his 1739 estate administration names son-in-law Thomas Johnson among his heirs.",
+      "bio": "**William Bond** (born about 1685; died intestate before June 6, 1739) was probably a son of **Peter Bond** and **Alice Unknown**. Peter's 1704 will names a son William. In 1733 a William Bond, aged about 48, testified that Peter Bond Jr. was his brother. We believe he is our William Bond, who died about 1739, though no record states it outright. (Source: Maryland Historical Magazine 16 [1921], pp. 222-223.)\n\nHe married **Mary Westbury**, whose death on **October 17, 1732** is entered in *St. John's Parish Register* (p. 41, image 349). In 1750, his heirs held *Addition* (50 ac.), *Buck Range* (148 ac.), *Laurence's Pasture* (150 ac.), and *Hannah's Delight* (196 ac.). Administration bond posted **June 6, 1739** explicitly names **\"Son-in-law Thomas Johnson\"** alongside daughters Sarah Love, Ann Bond, and the wives of John Rigdon and William Andrew.",
       "notes": "Batch 54 MSA S 538-58 lock (2027-01-02): Daughter #535 Alice (Bond) Johnson's 1774 will (L. 40, ff. 321-322) explicitly states 'my father William Bond did in his Life Convey to me ... Bonds Lott ... two Hundred Acres', locking the direct #535 -> #1070 William Bond -> #2140 Peter Bond bridge. Batch 56 MSA S 531-19 Liber DD-7 ff. 266-268 (23 Dec. 1742, Balt. Co., MD) triple-locks #534/#535 -> #1070: verbatim payment 'Of Money paid Thos. Johnson son in Law to the decd. for his Wifes portion as pr rect. app. 40.18.7'. Estate 797.0.4 pounds, disb. 662.6.1 1/4, bal. 134.14.2 3/4; John Philpott merchant in London; Thos. Bond Quaker affirmation; unrelated Somerset Co. Timothy Macomb account starts below Haridos rule on f. 268. Batch 57 MSA S 538-53 L.37 ff. 580-582 (2027-01-02): will of Sarah Bond (19 Apr. / 14 May 1770) verbatim 'unto my Step Daughter Alice Johnson one Gold Ring one Box Iron and heaters one Bell mettle Spice Morter and Pestle'; fixes Tamou/Tampon -> Taman. Also S 531-4 John Bond 1722 Tho. Johnson payment. Batch 58 vn-02 W324 (2027-01-02): MSA S538-44 (L.30) ff. 24-26, will of Thomas Bond (#1070's bro., 1755-12-18 / 1756-01-14, sons Thos/Wm/John/Joshua/Jacob, witn. Isaac Webster, Benj. Norris, Aquila Scott). MSA S531-69 ff. 164-166 (Wm. Johnson 1773-05-03) paid William Bond (0.4.9 / 0.3.10) & John Love. W325 cite-only: S530-3 (1687-99) L.XVI ff.170,172 seals William Westbury / Margaret Westbury -> Robert Olees remarriage proceeding. Discrepancy noted: WikiTree header lists death 1742-08-23, while Barnes cites intestate admin bond posted June 6, 1739.",
       "birthDate": "c. 1685-1689",
       "birthPlaceLabel": "Bush River, Baltimore County, Province of Maryland",
@@ -9919,7 +9929,7 @@
       "birthPlaceId": "england",
       "deathPlaceId": "harford-county-md",
       "summary": "English colonist transported to Maryland before 1653 (MSA Patents Liber 6, f. 125); settled along the Severn and Bush Rivers, acquired the 200-acre plantation Harris Trust in 1692, and left a 1704 will probated in Baltimore County in April 1705.",
-      "bio": "Born in England around 1636, Peter Bond was transported into the Province of Maryland before 1653 (recorded in Maryland Early Settlers Patent Books Liber 6, folio 125, and Liber 17, folio 551). By July 12, 1673, he held land at Swan Point on the north bank of the Severn River in Anne Arundel County (Liber IH 1, folio 123). Moving north to Baltimore County (now Harford County), he purchased the 140-acre Bush River plantation Prosperity on December 11, 1691, for 2,200 pounds of tobacco (Liber RM HS, folio 351), trading it a year later to Thomas Hedge for the 200-acre Harris Trust near Bynum's Run (folio 363). Around 1677 he married twice-widowed frontier matriarch Alice, raising four sons - Peter, Thomas, William, and John - before his death between August 23, 1704, and April 6, 1705 (will probated April 28, 1705, estate inventory 55 pounds 15 shillings). Peter's 1704 will names a son William. We believe he is the William Bond who died about 1739, but no record we have seen says so.",
+      "bio": "Born in England around 1636, Peter Bond was transported into the Province of Maryland before 1653 (recorded in Maryland Early Settlers Patent Books Liber 6, folio 125, and Liber 17, folio 551). By July 12, 1673, he held land at Swan Point on the north bank of the Severn River in Anne Arundel County (Liber IH 1, folio 123). Moving north to Baltimore County (now Harford County), he purchased the 140-acre Bush River plantation Prosperity on December 11, 1691, for 2,200 pounds of tobacco (Liber RM HS, folio 351), trading it a year later to Thomas Hedge for the 200-acre Harris Trust near Bynum's Run (folio 363). Around 1677 he married twice-widowed frontier matriarch Alice, raising four sons - Peter, Thomas, William, and John - before his death between August 23, 1704, and April 6, 1705 (will probated April 28, 1705, estate inventory 55 pounds 15 shillings). Peter's 1704 will names a son William. In 1733 a William Bond, aged about 48, testified that Peter Bond Jr. was his brother. We believe he is our William Bond, who died about 1739, though no record states it outright. (Source: Maryland Historical Magazine 16 [1921], pp. 222-223.)",
       "notes": "Batch 41 Harris Trust conveyance clause note (2027-01-01): Logged the Baltimore County 'Harris Trust' corrective-deed recital documenting the omitted 'heirs & assigns' fee-simple inheritance words in the earlier colonial conveyance involving Peter Bond. Batch 48 Harris His Trust acreage clash flag (2027-01-01): Points to Baltimore Co. Deeds Liber HW No. 2 / MSA Series C33; notes external secondary sources cite 300 acres for Harris His Trust vs. tree's 200 acres pending original patent/rent-roll verification. Batch 49 Harris's Trust 300 ac resolved & S512-6-4823 (2027-01-01): Patent Liber NS#B f. 390 (May 10, 1685, 300 ac, William Harris, surveyor Thomas Lightfoot, MSA S1190/S1426), conveyed May 25, 1685 to Thomas Hedge (ack. June 30, 1685, atty. Thomas Scudamore, MD Hist. Mag. Vol. 33); A.K. Bond (1930) splits 300 ac = 100 ac each to Thomas/John/William. Morgan's Lot (200 ac): Patent NS#2 f. 514 (Oct. 1, 1687) & Cert. BA-P f. 3347 (June 15, 1731, Thomas Bond). Notes Prosperity (1692) & Bond's Forest (MSA S1190-763/764, 1714 vs. 1727 clash). Chancery MSA S512-6-4823 (Acc. 17,898-4654, John Sewell vs. Peter Bond): flags Nov. 23 vs. Dec. 6, 1788 spread. Batch 50 1691-1708 exact primary chain (2027-01-01): Dec. 11, 1691 Rebecca Lightfoot -> Peter Bond (140-ac Prosperity, 2,200 lb tobacco); 1692 swap to Thomas Hedge for 200-ac Harris Trust; will Aug. 23, 1704 / Apr. 28, 1705 (inv. ~55 lb 15s 0d, MCW III Liber 3 f. 451); Apr. 6, 1705 Baltimore Liber I.R. No. PP pp. 176-179 (22 days pre-probate - verify Sr. vs. II execution); Aug. 18, 1708 Liber TR No. A f. 358 (100 lb bond to Philip Washington). Batch 53 AOMOL Vol. 67 pp. 407-408 lock (2027-01-01): Liber NN p. 632 (June 18, 1678), Peter Bond & Alice his wife (widow of Wm. Drury, d. c. Aug. 22, 1676 leaving only child Christian) v. James Rigby, exr. (6,143 lb tobacco damages + 656 lb costs). Balt. Co. Admin Bonds p. 103 (Dec. 29, 1738) documents Hester Bond admrx. of distinct Peter Bond Jr. Batch 54 MSA S 538-8, S 538-22, S 538-24 & S 537-2 lock (2027-01-02): Liber 3, ff. 451-452 (PDF pp. 83-84) cited as 'dated 23 Aug. [1704; year omitted in recorded copy], proved 28 Apr. 1705'; sons William & John 'free ... at the age of Eighteen' (born aft. 1686). Stephen Gill Jr. (L.14 ff. 432-434, 1717) names 'loving Unkle Peter Bond' and mother Jane Gill; John Bond s/o #2140 (L.16 ff. 84-85, pr. 1720-06-07) leaves 100a 'Harris his trust'; S 537-2 p. 19 indexes Bond, Peter 1705-6 XXV Inv. 181 Acct. 331 & 1707 XXVI Acct. 330. Batch 59 (2027-01-02) cite-only: cz-01 #26131 Harford Co. MD 1901 bios note Peter Bond (1660-1705) -> Thomas Bond (m.1700 Ann Robertson, d.1755/56) -> John Bond (m. Alice Ann Webster) and Jacob Bond (will 1780-10-02, Bel Air Orphans' Court). Batch 61 (2027-01-02): Linked sons' Prerogative Court wills (Peter Bond Jr. S 538-22 1718 & John Bond S 538-24 1720). Skipped redundant W328 re-renders of Liber 3 ff.451-452 (already live via b54 msa s538 8 pbond 1704 1705 p83 artifact/p84). Cite-only cz-cbvk P51: Harford Co. MD Pat. Cert. 861 Websters Gift (1796 Elizabeth Bond) & Pat. Cert. 412 Johnsons Choice (1802 Barnet/Josiah/James Johnson). HARD STOP ON PATERNAL BOND: Excluded Bond-2813 (William Bond of Highgate/Hoxton, London) - sourced only from a FamilySearch Pedigree Resource File and explicitly flagged by WikiTree editors as unrelated to the Cornwall Bond family. English parish unproved. Rejected WikiTree Bond-2813 (Highgate/Hoxton, London; WikiTree editor note Aug 3, 2022: 'Not a member of the Cornwall Bond family of Earth.'). Death refined: between Aug 23, 1704 and Apr 6, 1705 (probated Apr 28, 1705). Live HTTP 200 Archives of Maryland URLs verified: am67--58.html and am7--96.html. Do not conflate with unproven English parents (WikiTree Bond-2813 remains excluded).\n\nAdditional Archives of Maryland primary plates: (1) Vol. 22, p. 148 (April 4, 1698, Lib. L. L. 2, pp. 159-160) completes the concluding clause of the statutory Anne Arundel-Baltimore county boundary act anchored on Peter Bond Sr.'s marked trees (pairing directly with p. 147). (2) Vol. 30, p. 477 (July 17, 1716, L. H. J., p. 142) records eldest son 'Mr. Peter Bond' seated among four Baltimore County Lower House delegates under Speaker Mathew Tilghman Ward. (3) Anti-conflation benchmark: Vol. 18, p. 593 (May 8, 1778, Pulaski's Legion) documents Baltimore enlistee Thomas Bond (enlisted by Capt. Siggond; also distinct surname Edward Dannaly vs. O'Daniel) - kept separate from the earlier Harford/Baltimore Bond generation.",
       "birthDate": "abt 1636",
       "birthPlaceLabel": "England (unproved parish)",
@@ -9982,7 +9992,7 @@
       "birthPlaceId": null,
       "deathPlaceId": "harford-county-md",
       "summary": "Colonial Maryland matriarch who married four times: (1) Stephen Gill, (2) William Drury, (3) Peter Bond c. 1677, and (4) Philip Washington May 14, 1707. Maiden surname unproved.",
-      "bio": "**Alice** (maiden surname **unproved** despite frequent secondary attribution as *Cole*) led a remarkable frontier life in 17th-century Anne Arundel and Baltimore counties. She married (1) Mr. **Gill** (son Stephen Gill, b. c. 1673), (2) **William Drury** (will Aug 22, 1676), (3) **Peter Bond** (c. 1677, with whom she sued Drury's executor in June 1678 and had four sons including William), and (4) **Philip Washington** on May 14, 1707. By 1708 she separated from Philip Washington, when her eldest son **Peter Bond Jr.** gave a **£100 sterling bond** to support her (reported in the scholarly biographical summary by Papenfuse et al., *Biographical Dictionary of the Maryland Legislature*, Vol. 1 / *Archives of Maryland* Vol. 426, p. 141; not the original bond). She served as executrix of Peter Bond's 1704 will, posting bond June 25, 1705. Note: Papenfuse's 1718 estate summary listing enslaved people belongs solely to her son Peter Bond Jr. and is not attributed to Alice. Peter's 1704 will names a son William. We believe he is the William Bond who died about 1739, but no record we have seen says so.",
+      "bio": "**Alice** (maiden surname **unproved** despite frequent secondary attribution as *Cole*) led a remarkable frontier life in 17th-century Anne Arundel and Baltimore counties. She married (1) Mr. **Gill** (son Stephen Gill, b. c. 1673), (2) **William Drury** (will Aug 22, 1676), (3) **Peter Bond** (c. 1677, with whom she sued Drury's executor in June 1678 and had four sons including William), and (4) **Philip Washington** on May 14, 1707. By 1708 she separated from Philip Washington, when her eldest son **Peter Bond Jr.** gave a **£100 sterling bond** to support her (reported in the scholarly biographical summary by Papenfuse et al., *Biographical Dictionary of the Maryland Legislature*, Vol. 1 / *Archives of Maryland* Vol. 426, p. 141; not the original bond). She served as executrix of Peter Bond's 1704 will, posting bond June 25, 1705. Note: Papenfuse's 1718 estate summary listing enslaved people belongs solely to her son Peter Bond Jr. and is not attributed to Alice. Peter's 1704 will names a son William. In 1733 a William Bond, aged about 48, testified that Peter Bond Jr. was his brother. We believe he is our William Bond, who died about 1739, though no record states it outright. (Source: Maryland Historical Magazine 16 [1921], pp. 222-223.)",
       "notes": "Batch 50 1705-1708 admin bond & remarriage (2027-01-01): June 25, 1705 executrix Alice Bond posted admin bond (sureties Isaac Jackson & George Ogg); May 11, 1707 account styled 'Alice, now wife of Philip Washington'; Aug. 18, 1708 Baltimore Liber TR No. A f. 358 (son Peter Bond Jr. posted 100 lb sterling maintenance bond to Philip Washington). ANTI-CONFLATION: WikiTree URL slug is Cole-16180, yet the profile explicitly warns: 'her surname at birth is not proved.' Recorded honestly as surname 'Unknown'.",
       "marriedSurname": "Bond",
       "birthDate": "c. 1638-1650",
@@ -65765,7 +65775,7 @@
       "citation": "United States Patent and Trademark Office (USPTO), Patent No. US 7,363,168 B2, Apr. 22, 2008 (public domain)",
       "sourceUrl": "https://patentimages.storage.googleapis.com/17/62/6a/11756fd63cb6e5/US7363168.pdf",
       "language": "English",
-      "parsedTextEnglish": "United States Patent US 7,363,168 B2, Date of Patent: Apr. 22, 2008. Title: Adaptive Baseline Algorithm for Quantitative PCR. Inventors: Roger Taylor, San Diego, CA (US); Alan Ridgeway Orr, San Diego, CA (US). Assignee: Stratagene California, La Jolla, CA (US). Appl. No. 10/262,474, Filed Oct. 1, 2002. Abstract: Baseline subtraction algorithms developed to reduce tube-to-tube and cycle-to-cycle variabilities during real time PCR amplification. Confirms Gen 2 Alan R. Orr's full middle name 'Ridgeway' directly echoing grandfather Ridgeway Ralph Orr.",
+      "parsedTextEnglish": "United States Patent US 7,363,168 B2, Date of Patent: Apr. 22, 2008. Title: Adaptive Baseline Algorithm for Quantitative PCR. Inventors: Roger Taylor, San Diego, CA (US); Alan Ridgeway Orr, San Diego, CA (US). Assignee: Stratagene California, La Jolla, CA (US). Appl. No. 10/262,474, Filed Oct. 1, 2002. Abstract: Baseline subtraction algorithms developed to reduce tube-to-tube and cycle-to-cycle variabilities during real time PCR amplification.",
       "personIds": [
         "alan-r-orr",
         "ridgeway-ralph-orr"
@@ -82120,7 +82130,7 @@
       "citation": "SOA Trebon, DigiArchiv - Trebon Book 8019, img. 228 - Trebon Parish Baptism Register - Catharina Swobodowa, Domanin (Nov. 13, 1786) (1786-11-13). Public domain (1786 Bohemian parish register).",
       "sourceUrl": "https://digi.ceskearchivy.cz/8019/228",
       "language": "la",
-      "parsedTextEnglish": "Třeboň Parish Baptism Register (Book 8019, img. 228, Nov. 13, 1786). Catharina Swobodowa, daughter of Adamus Swoboda and Rosina of Domanín; godparents Mariana (wife) and Nicolaus Fuxa. House number masked and omitted.",
+      "parsedTextEnglish": "Třeboň Parish Baptism Register (Book 8019, img. 228, Nov. 13, 1786). Catharina Swobodowa, daughter of Adamus Swoboda and Rosina; godparents Mariana (wife) and Nicolaus Fuxa. The locus column (Domanín) is cropped off this plate; house number masked and omitted.",
       "contextOnly": false,
       "personIds": [
         "adamus-swoboda-domanin",
@@ -89941,7 +89951,7 @@
     },
     {
       "id": "art-b40-fayette-oh-deed-1846-survey680-samuel-webster-heirs-quitclaim",
-      "title": "Fayette County, Ohio Deed Book - Virginia Military Survey No. 680 Quitclaim Naming Heirs of Samuel Webster Deceased (1846)",
+      "title": "Fayette County, Ohio Deed Book pp. 78-79 - Survey No. 680 Quitclaim Deeds Naming Nancy Jane Webster (1846)",
       "type": "archive-extract",
       "dateLabel": "1846",
       "year": 1846,
@@ -89954,7 +89964,7 @@
       "citation": "Fayette County, Ohio Deed Record (1846): Quitclaim conveyance on Survey No. 680 involving the heirs of Samuel Webster deceased.",
       "sourceUrl": "https://www.familysearch.org/",
       "language": "en",
-      "parsedTextEnglish": "Original 1846 Fayette County deed settling Survey No. 680 tract boundaries for the estate and four minor heirs of Samuel Webster deceased alongside widow Judith (Monroe) Webster Tanquary and stepfather-guardian Abraham Tanquary.",
+      "parsedTextEnglish": "Three quitclaim deeds on Fayette County Deed Book pp. 78-79 (Survey/Entry No. 680 Clement Beddle, 103 acres, 1 dollar) settling the tract boundaries for heirs of Samuel Webster deceased. All three deeds print 'Nancy Jane Webster'; these pages do not print 'Judith', 'Monroe', 'Abraham Tanquary', 'stepfather-guardian', or 'minor'.",
       "contextOnly": false,
       "personIds": [
         "samuel-webster-1785",
@@ -90164,7 +90174,7 @@
     },
     {
       "id": "art-b40-fayette-oh-box329-1848-samuel-webster-partition-lot4-nancy-p5",
-      "title": "Fayette County, Ohio Common Pleas Box 329 - Commissioners Plat & Allotment Assigning Lot No. 4 to Minor Daughter Nancy Webster (1848)",
+      "title": "Fayette County, Ohio Common Pleas Box 329 - Commissioners Allotment Assigning One-Fourth Share to Nancy Webster (1848)",
       "type": "archive-extract",
       "dateLabel": "1848",
       "year": 1848,
@@ -90177,7 +90187,7 @@
       "citation": "Fayette County, Ohio Court of Common Pleas Loose Case Files, Box 329 (1848): Commissioners division allotting Lot No. 4 to Nancy Webster.",
       "sourceUrl": "https://www.familysearch.org/",
       "language": "en",
-      "parsedTextEnglish": "Commissioners' metes-and-bounds allotment from Fayette County Box 329 setting off widow Judith Tanquary's dower and assigning Partition Lot No. 4 in severalty to ten-year-old direct ancestor Nancy Webster.",
+      "parsedTextEnglish": "Commissioners' metes-and-bounds allotment from Fayette County Box 329 describing the 34-acre dower set off to widow Judith Tanquary and assigning 'one equal fourth part' to Nancy Webster. This page does not print 'Lot No. 4', a plat, 'Minor Daughter', or her age.",
       "contextOnly": false,
       "personIds": [
         "samuel-webster-1785",
@@ -90195,7 +90205,7 @@
     },
     {
       "id": "art-b40-fayette-oh-box329-1848-samuel-webster-partition-petition-p2",
-      "title": "Fayette County, Ohio Common Pleas Box 329 - Loose Partition Packet Naming Widow Judith Tanquary and the Four Children of Samuel Webster (1848)",
+      "title": "Fayette County, Ohio Common Pleas Box 329 - Partition Petition Naming Widow Judith Tanquary and Heirs of Samuel Webster (1848)",
       "type": "archive-extract",
       "dateLabel": "1848",
       "year": 1848,
@@ -90208,7 +90218,7 @@
       "citation": "Fayette County, Ohio Court of Common Pleas Loose Case Files, Box 329 (1848): Partition of Real Estate of Samuel Webster, Deceased.",
       "sourceUrl": "https://www.familysearch.org/",
       "language": "en",
-      "parsedTextEnglish": "Original unfolded courthouse packet sheet from Box 329 enumerating widow Judith (intermarried with Abraham Tanquary) and Samuel Webster's four surviving children and heirs at law: Sarah Ann, James Webster, Samuel Brice Webster, and minor daughter Nancy Jane Webster.",
+      "parsedTextEnglish": "Original unfolded courthouse packet sheet from Box 329 naming widow Judith (intermarried with Abraham Tanquary) and Samuel Webster's heirs/coparceners Sarah Ann, James Webster, Samuel Webster, and Nancy Webster ('minors under the age of Eighteen & twenty one years'). Middle names 'Brice' and 'Jane' and the phrase 'four surviving children' do not appear on this page (note 'Nancy Jane Webster' does appear on the 1846 Survey 680 quitclaim deeds).",
       "contextOnly": false,
       "personIds": [
         "samuel-webster-1785",
@@ -92830,7 +92840,7 @@
     },
     {
       "id": "art-b40-fayette-oh-probate-p343-1861-judith-tanquary-estate-nancy-orr-p1",
-      "title": "Fayette County, Ohio Probate Record, pp. 343-344 - Estate of Judith Tanquary Naming Daughter 'Nancy Orr Formerly Nancy Webster Wife of William Orr in Piatt Co., Illinois' (1861)",
+      "title": "Fayette County, Ohio Probate Record, pp. 343-344 - Estate of Judith Tanquary Petition Naming Heirs (1861-1862)",
       "type": "archive-extract",
       "dateLabel": "August 1861",
       "year": 1861,
@@ -92843,7 +92853,7 @@
       "citation": "Fayette County, Ohio Probate Court Estate Record, pp. 343-344 (August 1861): Administration of Judith Tanquary deceased, George W. Monroe Administrator.",
       "sourceUrl": "https://www.familysearch.org/",
       "language": "en",
-      "parsedTextEnglish": "Landmark three-family proof sheet administered by Judith's brother George W. Monroe: explicitly names sister 'Mary Pool formerly Mary Monroe', the unknown heirs of brother 'Hugh Monroe decd in Illinois', daughter 'Sarah Ann Ledington in DeWitt Co. Illinois', children 'James Webster, Samuel Webster, & Nancy Orr formerly Nancy Webster wife of William Orr in Piatt Co. Illinois', and youngest son 'Benjamin Tanquary' - tying the Fauquier Virginia Monroes, Fayette Ohio Websters/Tanquarys, and Illinois William and Nancy Jane Orr household together in one primary court record.",
+      "parsedTextEnglish": "Fayette County, Ohio Probate Record, pp. 343-344 (term 30 Aug 1862, petition 17 June 1861), estate of Judith Tanquary administered by George W. Monroe. Lists 'Mary Pool formerly Mary Monroe', the unknown heirs of 'Hugh Monroe decd in Illinois', 'Sarah Ann Ledington in DeWitt Co. Illinois', 'James Webster, Samuel Webster, & Nancy Orr formerly Nancy Webster wife of William Orr in Piatt Co. Illinois', and 'Benjamin Tanquary' as 'heirs having the next estate of inheritance'. These pages print no kinship words (no 'brother', 'sister', 'daughter', 'children', or 'youngest son'); kinship comes from Fauquier WB 16/19, Box 329, and Minute G.",
       "contextOnly": false,
       "personIds": [
         "judith-unknown-1800",
@@ -92904,7 +92914,7 @@
       "citation": "Fayette County, Ohio Probate Court Estate Record, pp. 347-348: Appraisement (31 August 1861) and sale report (30 August 1862) on Estate of Judith Tanquary deceased.",
       "sourceUrl": "https://www.familysearch.org/",
       "language": "en",
-      "parsedTextEnglish": "Continuation probate pages recording the 31 August 1861 400-dollar real-estate appraisement and 30 August 1862 281-dollar administrator's sale to Catharine McArthur on the estate of Judith (Monroe) Webster Tanquary, establishing her death in Fayette County shortly before August 1861.",
+      "parsedTextEnglish": "Continuation probate pages recording the 31 August 1861 400-dollar real-estate appraisement and 30 August 1862 281-dollar administrator's sale to Catharine McArthur on the estate of 'Judith Tanquary deceased', establishing her death in Fayette County shortly before August 1861.",
       "contextOnly": false,
       "personIds": [
         "judith-unknown-1800",
@@ -94413,7 +94423,7 @@
       "citation": "Prazsky dennik, Oct. 22, 1869, p. 2, col. 3 (Kramerius 5, PD; corrects earlier p. 4 note).",
       "sourceUrl": "https://kramerius5.nkp.cz/uuid/uuid:0fd5dbdf-8d1e-42c8-8873-04a249ddc8d1",
       "language": "Czech",
-      "parsedTextEnglish": "Reports Oct. 16, 1869 (6 p.m.) fire behind uninsured cottager Jakub Kotek's stable in Outesov near Bavorov destroying the stable and two neighboring buildings (2,000 gulden damage); fought by Bavorov, Vodnany, Blsko, Krajnicko, and Svinetice brigades. Confirms surname Kotek (not Hotek) in Outesov by 1869.",
+      "parsedTextEnglish": "Reports Oct. 16, 1869 (6 p.m.) fire behind uninsured cottager Jakub Kotek's stable in 'Outechove' (printed spelling) near Bavorov destroying the stable and two neighboring buildings (2,000 gulden damage); fought by Bavorov, Vodnany, Blsko, Krajnicko, and Svinetice brigades. Confirms surname Kotek (not Hotek) in Outesov by 1869.",
       "contextOnly": true,
       "personIds": [
         "john-m-kotek-sr"
@@ -97022,7 +97032,7 @@
       "citation": "1880 U.S. Census, Danville Twp., Vermilion Co., IL, ED 208, Page No. 76 (folio 312D), Dw. 687 / Fam. 726, L34-40 (NARA T9 Roll 255, leaf n114). Public domain (U.S. federal).",
       "sourceUrl": "https://archive.org/details/10thcensus0255unit/page/n114/mode/1up",
       "language": "English",
-      "parsedTextEnglish": "Walker, William H. (54 M, married, Farmer, VA/VA/VA); Hannah (35 F, wife, cannot read/write, OH/PA/PA); Leroy (19 M, son [stepson], laborer, 3 mos unemp., cannot write, IL/VA/OH); Ella A. (11 F, dau., school 7 mos, IL/VA/OH); Charles H. (8 M, son, school 7 mos, IL/VA/OH); Ida M. (6 F, dau., IL/VA/OH); Frank (2 M, son, IL/VA/OH). Proves Frank Joseph Walker (1877-1966) as son of William H. & Hannah and shows Ella A. survived past June 1880.",
+      "parsedTextEnglish": "Walker, William H. (54 M, married, Farmer, VA/VA/VA); Hannah (35 F, wife, cannot read/write, OH/PA/PA); Leroy (19 M, son, laborer, 3 mos unemp., cannot write, IL/VA/OH); Ella A. (11 F, dau., school 7 mos, IL/VA/OH); Charles H. (8 M, son, school 7 mos, IL/VA/OH); Ida M. (6 F, dau., IL/VA/OH); Frank (2 M, son, IL/VA/OH). Census lists Frank, age 2, as son of William H. & Hannah and shows Ella A. survived past June 1880.",
       "contextOnly": false,
       "personIds": [
         "william-henry-walker",
@@ -100158,7 +100168,7 @@
       "citation": "Amerikan (Chicago), Oct. 20, 1886, p. 29 (Kramerius 5, PD).",
       "sourceUrl": "https://kramerius5.nkp.cz/uuid/uuid:b97a5670-c89b-11ea-b7a2-005056827e51",
       "language": "Czech",
-      "parsedTextEnglish": "SS Wieland sailed Hamburg Sept. 26, 1886 to NY; steerage lists 'Kotek Eva s rod.' (hidden from search by OCR 'Kotex'). Confirms Eva J. Kotek and children sailed on the exact same ship John M. Kotek took in Oct. 1885.",
+      "parsedTextEnglish": "SS Wieland sailed Hamburg Sept. 26, 1886 to NY; steerage lists 'Kotek Eva s rod.' (hidden from search by OCR 'Kotex'). Prints 'Kotek Eva s rod.' only.",
       "contextOnly": false,
       "personIds": [
         "eva-hauffe",
@@ -104289,7 +104299,7 @@
       "citation": "Lakeside Annual Directory of the City of Chicago (1900), p. 1078, col. 2, Newberry Library Digital Collections.",
       "sourceUrl": "https://collections.newberry.org/asset-management/2KXJ8Z8MIXOQW",
       "language": "English",
-      "parsedTextEnglish": "John Kotek, tailor, householder on N. Wood St. (1000 block between Augusta and Thomas, Ward 14, West Town), the same building shared with son Charles F. Kotek in 1902.",
+      "parsedTextEnglish": "John Kotek, tailor, householder on N. Wood (Ward 14, West Town; pre-1909 Chicago numbering printed on page).",
       "contextOnly": false,
       "personIds": [
         "john-m-kotek-sr"
@@ -120848,7 +120858,7 @@
       "citation": "14thcensusofpopu411unit IA n1088, Vermilion Co., IL, Danville Twp., Danville City, Ward 7 Pct. 5, SD 10, ED 177, Sh. 10B, Jan. 16, 1920 (Grace L. Shields), 900-block Chicago Ave. (Cols. 1-2 masked solid #000000), Dw. 248 (PD).",
       "sourceUrl": "https://archive.org/details/14thcensusofpopu411unit/page/n1088/mode/1up",
       "language": "en",
-      "parsedTextEnglish": "14thcensusofpopu411unit IA n1088, Vermilion Co., IL, Danville Twp., Danville City, Ward 7 Pct. 5, SD 10, ED 177, Sh. 10B, Jan. 16, 1920 (Grace L. Shields), 900-block Chicago Ave. (Cols. 1-2 masked solid #000000), Dw. 248 / Fam. 255 (L51-57) + next door Dw. 249 / Fam. 256 (L58-59):",
+      "parsedTextEnglish": "14thcensusofpopu411unit IA n1088, Vermilion Co., IL, Danville Twp., Danville City, Ward 7 Pct. 5, SD 10, ED 177, Sh. 10B, Jan. 16, 1920 (Grace L. Shields), 900-block Chicago Ave. (Cols. 1-2 masked solid #000000). Dw. 248 / Fam. 255: L51 Duprey, Ida (Head, R, F, W, 43, Wd, r/w yes, IL/PA/PA, English yes, Keeper, Boarders, O.A.); L52 Charles (Son, M, W, 17, S, school No, r/w yes, IL/OH/IL, Laborer, Bottle Factory, W); L53 Albert (Son, M, W, 12, S, school yes, r/w yes, IL/OH/IL, None); L54 Audrey (Daughter, F, W, 8 + fraction, S, school yes, OH/OH/IL, None); L55 Della (Daughter, F, W, 6 + fraction, S, school yes, OH/OH/IL, None); L56 William (Son, M, W, 2, S, OH/OH/IL, None); L57 McFree [sic], William (Boarder, M, W, 46, Wd, r/w yes, OH/PA/PA, Brick mason, W). Dw. 249 / Fam. 256: L58 Harper, Wm. (Head, R, M, W, 39, M, r/w yes, IN/IN/US, Laborer, Cement, W); L59 Mabel (Wife, F, W, 36, M, r/w yes, PA/IN/PA, None).",
       "contextOnly": false,
       "personIds": [
         "ida-mae-walker",
@@ -121350,7 +121360,7 @@
       "citation": "Bilek v. Garrity, 229 Ill. App. 645 (Apr. 11, 1923), leaf 667 (p. 2; W. Congress St. house # masked; PD).",
       "sourceUrl": "https://archive.org/details/illinoisappellat229illi/page/n666/mode/1up",
       "language": "English",
-      "parsedTextEnglish": "Records police seizing the car on June 26, 1920 at Charles Kotek's W. Congress St. garage, Kotek testifying he conducted a saloon and restaurant in February 1919 and bought the car for $1,150.00 from customer John J. Fields on Feb. 28, 1919, then transferred it to his mother-in-law Anna Bilek on Jan. 26, 1920.",
+      "parsedTextEnglish": "Records police seizing the car on June 26, 1920 at Charles Kotek's W. Congress garage, Kotek testifying he conducted a saloon and restaurant in February 1919 and bought the car from customer John J. Fields on Feb. 28, 1919, stating it was 'sold or given' to 'plaintiff, his mother-in-law' on Jan. 26, 1920. Neither the dollar amount nor the name 'Anna Bilek' appears on p. 2.",
       "contextOnly": false,
       "personIds": [
         "charles-frank-kotek",
@@ -121378,7 +121388,7 @@
       "citation": "Bilek v. Garrity, 229 Ill. App. 645 (Apr. 11, 1923), leaf 677 (p. 7; PD).",
       "sourceUrl": "https://archive.org/details/illinoisappellat229illi/page/n676/mode/1up",
       "language": "English",
-      "parsedTextEnglish": "Details the tampered brass plate ('especially the figure 7') and Montreal owner William Duncan's deposition proving genuine Peerless Serial 170428 (Engine 2645) sat in his Montreal garage daily in June 1920.",
+      "parsedTextEnglish": "Details the tampered brass plate ('especially the figure 7') and Montreal owner William Duncan's deposition stating genuine Peerless Serial 170428 (worn final digit appears open like 170423 on this plate; Engine 2645 confirmed) sat in his Montreal garage daily in June 1920.",
       "contextOnly": false,
       "personIds": [
         "charles-frank-kotek",
@@ -125439,7 +125449,7 @@
       "citation": "1940 U.S. Census, Vermilion County, Illinois, Danville, ED 92-13, Sheet 61B, lines 66-70 (April 18, 1940; NAID 131986531).",
       "sourceUrl": "https://catalog.archives.gov/id/131986531",
       "language": "English",
-      "parsedTextEnglish": "Household 112 (N. Jackson St.): Ridgeway R. Orr (35, craftsman, W.P.A. furniture, 22 weeks in 1939, 287 dollars), Pearl M. (31), Eleanore M. (13, sample line: parents IL/IL), Roy E. (10), and Allan R. (1). All five are deceased.",
+      "parsedTextEnglish": "Household 112 (Danville, IL; only 'Jackson' is visible, prefix cropped): Ridgeway R. Orr (35), Pearl M. (31), Eleanore M. (13), Roy E. (10), and Allan R. (1). Columns 20-34 (occupation, 1939 weeks worked, wages) and the bottom sample line are cropped off this plate.",
       "contextOnly": false,
       "personIds": [
         "ridgeway-ralph-orr",
@@ -125470,7 +125480,7 @@
       "citation": "1940 U.S. Census, Vermilion County, Illinois, Danville, ED 92-16, Sheet 14A (April 20, 1940; NAID 131986671). Infant age-in-months on line 12 redacted.",
       "sourceUrl": "https://catalog.archives.gov/id/131986671",
       "language": "English",
-      "parsedTextEnglish": "Household 247 (Oakwood Ave.): Charles Kotek (60, widowed, Bohemia, naturalized, merchant, hardware) and Anna Bilek (74, mother-in-law, widowed, Bohemia, first papers), both same house in 1935. Household 248: Irvin Kotek (30, H4, IL, salesman, hardware), Helen (27, H4, IL), both same house in 1935, and one living infant daughter (line 12 redacted). Household 250 (two doors down): Edward Orr (50, plumber) and family including Lewis (Louis R., 26).",
+      "parsedTextEnglish": "Household 247 (Oakwood Ave.): Charles Kotek (60, widowed, Bohemia, naturalized) and Anna Bilek (74, mother-in-law, widowed, Bohemia, first papers), both same house in 1935. Household 248: Irvin Kotek (30, H4, IL), Helen (27, H4, IL), both same house in 1935, and daughter Margaret (line 12 first name visible; age black-boxed). Household 250 (two doors down): Edward Orr (50) and family including Lewis (26). Occupation columns are cropped off this plate.",
       "contextOnly": false,
       "personIds": [
         "charles-frank-kotek",
@@ -125612,7 +125622,7 @@
       "citation": "1940 U.S. Census, Danville, Vermilion Co., IL, ED 92-38, Sh. 3A (NAID 131987409, redacted).",
       "sourceUrl": "https://catalog.archives.gov/id/131987409",
       "language": "English",
-      "parsedTextEnglish": "Thomas Lynch (71 M, England) and wife Ida (65 M, Illinois) on Commercial St., Danville - both listing 1935 residence as Calamine, Lafayette Co., Wisconsin.",
+      "parsedTextEnglish": "Thomas Lynch (71 M, England) and wife Ida (65 F, Illinois) in Danville (address cropped/redacted) - Thomas listing 1935 residence as Calamine, Lafayette Co., Wisconsin (Ida's 1935 county cell is blank/ditto).",
       "contextOnly": false,
       "personIds": [
         "thomas-lynch-1869-1947",
@@ -126023,7 +126033,7 @@
       "citation": "NARA RG 147, Illinois WWII Draft Registration Cards (NAID 698120516, image 1428), October 16, 1940.",
       "sourceUrl": "https://catalog.archives.gov/id/698120516",
       "language": "English",
-      "parsedTextEnglish": "Ridgeway Ralph Orr, N. Jackson St., Danville, Illinois; age 35, born March 22, 1905, Danville; contact Margaret Pearl Orr (wife); employer None. Signed Ridgeway R. Orr.",
+      "parsedTextEnglish": "Ridgeway Ralph Orr, Danville, Illinois (address line black-box redacted on card image); age 35, born March 22, 1905, Danville; contact Margaret Pearl Orr (wife); employer None. Signed Ridgeway R. Orr.",
       "contextOnly": false,
       "personIds": [
         "ridgeway-ralph-orr",
@@ -128854,7 +128864,7 @@
       "citation": "1950 U.S. Census, Cicero, Cook Co., IL, ED 104-34 (penned 104-3), Sh. 3, lines 1-4 & Sample Line 4 (Apr. 1, 1950, Mary Malanca; NARA roll 43290879-Illinois-127231-0004; cols. 1-3 and line 5 minor grandson masked).",
       "sourceUrl": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-127231%2F43290879-Illinois-127231-0004.jpg/full/2600,/0/default.jpg",
       "language": "English",
-      "parsedTextEnglish": "Anti-conflation household (distinct from John M. Kotek 1847-1933). Line 1: John M. Kotek, head, 62, married, born Czechoslovakia (code 124), naturalized Yes, hammer operator at a drop forge mill (matches 1942 M2097_157-01122, b. Oct. 14, 1887, Slovenice). Line 2: Marie Kotek, wife, 60, married, born Czechoslovakia, naturalized Yes. Line 3: William Kotek, son, 39, never married, born Texas (code 074), draftsman for home building contractors. Line 4 (Sample Line 4): Alma Rainey, daughter, 37, married, born Texas (code 074), saleslady in a retail department store; Sample Line 4: parents Czechoslovakia / Czechoslovakia (code 424), highest grade S11, finished No. Both adult children born c. 1910-1913 in Texas prove a pre-Cicero Texas stay, though this Cicero John M. Kotek (62 in Apr. 1950) is kept cautiously separate from the SPJST Lodge West No. 36 financial secretary John M. Kotek reported dead Dec. 28, 1951 at age 67 via a Fayetteville, TX correspondent pending a Texas death certificate. Line 5 minor masked; cols. 1-3 masked.",
+      "parsedTextEnglish": "Anti-conflation household (distinct from John M. Kotek 1847-1933). Line 1: John M. Kotek, head, 62, married, born Czechoslovakia (code 124), naturalized Yes, hammer operator at a drop forge mill. Line 2: Marie Kotek, wife, 60, married, born Czechoslovakia, naturalized Yes. Line 3: William Kotek, son, 39, never married, born Texas (code 074), draftsman for home building contractors. Line 4 (Sample Line 4): Alma Rainey, daughter, 37, married, born Texas (code 074), saleslady in a retail department store. Crop ends at Line 4; the bottom sample-line strip is not visible on this plate. Line 5 minor masked; cols. 1-3 masked.",
       "contextOnly": true,
       "personIds": [
         "john-m-kotek-sr"
@@ -132471,7 +132481,7 @@
       "citation": "United Nations Security Council Document S/8020, 1966-1967 TTPI Report, p. 51, UN Digital Library.",
       "sourceUrl": "https://digitallibrary.un.org/record/520599/files/S_8020-EN.pdf",
       "language": "English",
-      "parsedTextEnglish": "Confirms land-based DC-4 aircraft served every district except Ponape through 1967: 'Construction of an airfield was under way in Ponape, still serviced by amphibious aircraft' (Grumman SA-16 Albatross flying boats or logistic vessels).",
+      "parsedTextEnglish": "Confirms land-based DC-4 aircraft served every district except Ponape through 1967: 'Construction of an airfield was under way in Ponape, still serviced by amphibious aircraft'.",
       "contextOnly": true,
       "personIds": [
         "alan-orr-sr",
@@ -132500,7 +132510,7 @@
       "citation": "NARA RG 490, NAID 40020182, Peace Corps FY 1968 Congressional Budget Presentation, p. 25.",
       "sourceUrl": "https://catalog.archives.gov/id/40020182",
       "language": "English",
-      "parsedTextEnglish": "East Asia/Pacific table confirming 0 Micronesia volunteers in 1962-1966, rising to 438 in FY 1967 and 665 in FY 1968.",
+      "parsedTextEnglish": "East Asia/Pacific table with blank dotted lines for Micronesia in 1962-1966, rising to 438 ('now scheduled') in FY 1967 and 665 ('estimated') in FY 1968.",
       "contextOnly": true,
       "personIds": [
         "alan-orr-sr"
@@ -132867,7 +132877,7 @@
       "citation": "Mrs. Forrest L. (Erma Lou Coy) Duprey, Dupre-Duprey-Dupree (Sept. 1969), p. 8 (leaf n30), Internet Archive. Living month/day birthdates redacted.",
       "sourceUrl": "https://archive.org/details/dupredupreydupre00dupr/page/n30/mode/1up",
       "language": "English",
-      "parsedTextEnglish": "Compiled cousin genealogy recording Alan R. Orr (b. March 17, 1939, Danville, IL), married December 21, 1962 in Redlands, CA to Alice Kotek (daughter of Irwin and Helen McCool Kotek), son Alan R. Orr Jr. born 1964 in Ponape, East Caroline Islands, and daughter Eve S. Orr born 1968 in San Bernardino, CA. Living month and day birthdates masked.",
+      "parsedTextEnglish": "Compiled cousin genealogy recording Alan R. Orr (b. March 17, 1939, Danville, IL), married December 21, 1962 in Redlands, CA to Alice Kotek (daughter of 'Ervin' and Helen '(McCool)' Kotek, source spelling verbatim), son Alan R. Orr Jr. born 1964 in Ponape, 'East Caroline Island' (singular), and daughter Eve S. Orr born 1968 in San Bernardino, CA. Living month and day birthdates masked.",
       "contextOnly": false,
       "personIds": [
         "alan-orr-sr",
@@ -165327,7 +165337,7 @@
       "sortDate": "1685-01-01",
       "placeId": "harford-county-md",
       "placeLabel": "Bush River, Baltimore County, Province of Maryland",
-      "description": "Son of immigrant Peter Bond. A 1733 Maryland land commission states his age as 48 (b. c. 1685); his 1739 estate administration explicitly names son-in-law Thomas Johnson among his heirs.",
+      "description": "Probably the son of immigrant Peter Bond. A 1733 Maryland land commission states a William Bond's age as 48 (b. c. 1685); his 1739 estate administration names son-in-law Thomas Johnson among his heirs.",
       "relatedPersonIds": [
         "peter-bond-1636",
         "alice-unknown-bond"
@@ -171439,7 +171449,7 @@
       "sortDate": "1747-01-01",
       "placeId": "baltimore-county-md",
       "placeLabel": "Monocacy / Frederick County, Maryland or Pennsylvania frontier",
-      "description": "Youghiogheny River warrantee ('Crooked Bottom', Turkeyfoot Township, Bedford County, PA, 1787-1793) and Fleming County, Kentucky landowner whose 1817 will (Will Book B, p. 59), November 1817 administration order (Order Book p. 122), and c. 1818 Mason County Chancery revivor prove his five children including son Emanuel Vantrease.",
+      "description": "Youghiogheny River warrantee ('Crooked Bottom', Turkeyfoot Township, Bedford County, PA, 1787-1793) and Fleming County, Kentucky landowner whose 1817 will (Will Book B, p. 59), November 1817 administration order (Order Book p. 122), and c. 1818 Mason County Chancery revivor prove his five children including son Emanuel Vantrease. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
       "relatedPersonIds": [],
       "artifactIds": [
         "art-b40-fleming-ky-wbb-p59-1817-frederick-vantrease-sr-will"
@@ -172177,7 +172187,7 @@
       "sortDate": "1754-01-01",
       "placeId": null,
       "placeLabel": null,
-      "description": "Surviving wife of Johann Frederick VanTrease Sr. in Fleming County, Kentucky (named 'my beloved wife Keziah' in his August 28, 1817 will; relinquished administration in November 1817) and probable mother of Emanuel Vantrease. Her maiden name may not have been Jones; we have not found a record that says so.",
+      "description": "Surviving wife of Johann Frederick VanTrease Sr. in Fleming County, Kentucky (named 'my beloved wife Keziah' in his August 28, 1817 will; relinquished administration in November 1817) and probable mother of Emanuel Vantrease. Her maiden name may have been Jones, but we have not found a record that says so. Their son Emanuel is proven by Frederick's will. Whether Emanuel was Priscilla Orr's father is not.",
       "relatedPersonIds": [],
       "artifactIds": [
         "art-b40-fleming-ky-wbb-p59-1817-frederick-vantrease-sr-will"
@@ -173580,7 +173590,7 @@
       "sortDate": "1764-01-01",
       "placeId": "botetourt-county-va",
       "placeLabel": "Botetourt County, Virginia",
-      "description": "Verified Sheriff of Monroe County, Virginia (1831-1833) per Oren F. Morton (1916), A History of Monroe County, West Virginia, naming deputies Oliver Beirne Jr., Newton E. Keenan, and William Adair.",
+      "description": "Probably the son of William Walker.",
       "relatedPersonIds": [
         "william-walker-1725"
       ],
@@ -177481,7 +177491,7 @@
       "sortDate": "1782-01-01",
       "placeId": "berkeley-county-wv",
       "placeLabel": "Berkeley County, Virginia (now West Virginia)",
-      "description": "Union Township, Fayette County, OH pioneer farmer documented in Putnam (1872) and Fayette Co. Chancery Court Minute Books (earlyminutebooks00daug) serving as estate appraiser directly beside surety Emanuel Ventrees (Van Treese) in the William Snodgrass estate and beside administrator James B. Webster.",
+      "description": "Probably the son of James Orr and Eleanor Park.",
       "relatedPersonIds": [
         "james-orr-1745",
         "eleanor-park-1753"
@@ -178380,7 +178390,7 @@
       "sortDate": "1787-01-01",
       "placeId": "bedford-county-pa",
       "placeLabel": "Hopewell Township, Bedford County, Pennsylvania",
-      "description": "Daughter of Revolutionary War POW Felix McIlhany; married Joseph Orr in Harrison County, Kentucky in 1803.",
+      "description": "Probably the daughter of Felix McIlhany; married Joseph Orr in Harrison County, Kentucky in 1803.",
       "relatedPersonIds": [
         "felix-mcilhany-1755",
         "jane-orr-1757"
@@ -178577,7 +178587,7 @@
       "sortDate": "1788-01-01",
       "placeId": "allegheny-county-pa",
       "placeLabel": "Near Pittsburgh, Allegheny County, Pennsylvania",
-      "description": "Court-proven son of Johann Frederick VanTrease Sr. of Fleming County, Kentucky (1817 will & Mason County Chancery revivor); migrated to Ross and Fayette Counties, Ohio alongside Joseph and James Orr before dying March 8, 1858 in LaRue County, Kentucky, where the November 8, 1859 Order Book (p. 164) names all seventeen surviving children.",
+      "description": "Court-proven son of Johann Frederick VanTrease Sr. of Fleming County, Kentucky (1817 will & Mason County Chancery revivor); migrated to Ross and Fayette Counties, Ohio alongside Joseph and James Orr before dying March 8, 1858 in LaRue County, Kentucky, where the November 8, 1859 Order Book (p. 164) names all seventeen surviving children. His link to Priscilla Orr is unproven.",
       "relatedPersonIds": [
         "frederick-vantrease-sr-d1817",
         "keziah-jones-vantrease-ky"
@@ -182771,7 +182781,7 @@
       "sortDate": "1809-01-01",
       "placeId": "washington-ch-fayette-oh",
       "placeLabel": "Wayne Township, Fayette County, Ohio",
-      "description": "Fayette County, Ohio farmer who married Priscilla Ann Van Treese in Ross County in 1831 and relocated to Danville, Illinois by 1870.",
+      "description": "Probably the son of Joseph Orr and Nancy Agnes McIlhany. Fayette County, Ohio farmer who married Priscilla Ann Van Treese in Ross County in 1831 and relocated to Danville, Illinois by 1870.",
       "relatedPersonIds": [
         "joseph-orr-1782",
         "nancy-agnes-mcilhany-1787"

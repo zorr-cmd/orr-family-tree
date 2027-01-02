@@ -564,8 +564,8 @@ export function mergeDatasetWithCustomState(
     }
   }
 
-  // Fill in Ahnentafel numbers for verified/probable/custom direct ancestors
-  // (never jump across a 'gap' or 'hypothesized' bridge onto unlinked outer rings)
+  // Fill in Ahnentafel numbers for verified/probable/custom and linked hypothesized direct ancestors
+  // (never jump across a 'gap' bridge onto unlinked outer rings)
   const root = peopleMap.get(ROOT_PERSON_ID);
   if (root) {
     const ahnenCollector = new Map<string, Set<number>>();
@@ -575,7 +575,7 @@ export function mergeDatasetWithCustomState(
       if (!p) return;
       if (
         ahnen > 1 &&
-        (p.confidence === 'gap' || p.confidence === 'hypothesized') &&
+        p.confidence === 'gap' &&
         !p.isCustom
       ) {
         return;
@@ -617,6 +617,9 @@ export function mergeDatasetWithCustomState(
       (p.confidence === 'verified' || p.confidence === 'probable' || p.isCustom) &&
       p.ahnenNumbers.length > 0
   );
+  const unprovenDirectCount = people.filter(
+    (p) => p.confidence === 'hypothesized' && !p.isCustom && p.ahnenNumbers.length > 0
+  ).length;
   const maxGeneration = activePeople.reduce(
     (acc, p) => Math.max(acc, p.generation || 1),
     1
@@ -656,6 +659,9 @@ export function mergeDatasetWithCustomState(
     meta: {
       ...(raw.meta || raw.stats || {}),
       totalPeople: people.length,
+      directAncestors: activePeople.length + unprovenDirectCount,
+      supportedDirectAncestors: activePeople.length,
+      unprovenDirectAncestors: unprovenDirectCount,
       maxGeneration,
       verifiedPeople: people.filter((p) => p.confidence === 'verified').length,
       probablePeople: people.filter((p) => p.confidence === 'probable').length,

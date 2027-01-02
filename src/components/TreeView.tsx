@@ -123,11 +123,11 @@ export const TreeView: React.FC<TreeViewProps> = ({
     dataset.people.find((p) => p.ahnenNumbers.includes(1)) ||
     dataset.people[0];
 
-  // Filter strictly to verified / probable / user-added direct ancestors (no "gap" or "hypothesized" fake boxes)
+  // Include verified / probable / user-added / linked hypothesized direct ancestors (no "gap" fake boxes)
   const eligibleAncestors = useMemo(() => {
     return dataset.people.filter((p) => {
       if (!p.ahnenNumbers || p.ahnenNumbers.length === 0) return false;
-      if (p.confidence === 'gap' || p.confidence === 'hypothesized') {
+      if (p.confidence === 'gap') {
         return Boolean(p.isCustom);
       }
       return true;
@@ -1067,6 +1067,7 @@ export const TreeView: React.FC<TreeViewProps> = ({
           )}
           <span className="fan-tooltip-sub">
             · {getRelationshipLabel(hovered.person, peopleById)}
+            {hovered.person.confidence === 'hypothesized' ? ' · Unproven link' : ''}
           </span>
         </div>
       )}

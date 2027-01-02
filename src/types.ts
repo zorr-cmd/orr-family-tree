@@ -192,6 +192,12 @@ export interface DatasetMeta {
   version?: string | number;
   maxGeneration?: number;
   totalPeople?: number;
+  directAncestors?: number;
+  supportedDirectAncestors?: number;
+  unprovenDirectAncestors?: number;
+  verifiedDirectAncestors?: number;
+  probableDirectAncestors?: number;
+  hypothesizedDirectAncestors?: number;
   verifiedPeople?: number;
   probablePeople?: number;
   totalArtifacts?: number;

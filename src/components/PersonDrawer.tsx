@@ -243,6 +243,8 @@ export const PersonDrawer: React.FC<PersonDrawerProps> = ({
             >
               {person.confidence === 'probable'
                 ? 'Probable primary link'
+                : person.confidence === 'hypothesized'
+                ? 'Unproven link'
                 : person.confidence}
             </span>
           )}

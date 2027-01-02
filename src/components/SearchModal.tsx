@@ -49,7 +49,14 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           kind: 'person',
           id: p.id,
           title: p.displayName,
-          subtitle: [span, p.birthPlaceLabel].filter(Boolean).join(' · ') || p.summary,
+          subtitle:
+            [
+              span,
+              p.birthPlaceLabel,
+              p.confidence === 'hypothesized' ? 'Unproven link' : '',
+            ]
+              .filter(Boolean)
+              .join(' · ') || p.summary,
           categoryLabel: 'Person',
         },
         haystack: `${p.displayName} ${p.surname} ${p.marriedSurname || ''} ${
