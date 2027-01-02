@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Crosshair, ExternalLink, FileText, Search } from 'lucide-react';
 import {
   Artifact,
@@ -31,6 +31,8 @@ const TYPE_DISPLAY: Record<ArtifactType, string> = {
   'archive-extract': 'Archival extract',
 };
 
+const PAGE_SIZE = 96;
+
 export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
   dataset,
   subMode,
@@ -40,6 +42,12 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
   onSelectPerson,
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
+  const [page, setPage] = useState(1);
+  const scrollRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    setPage(1);
+  }, [typeFilter, searchQuery, subMode, dataset.artifacts.length]);
 
   const peopleById = useMemo(() => {
     const m = new Map<string, Person>();
@@ -71,6 +79,77 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
       return (artifactSearchMap.get(a.id) || '').includes(q);
     });
   }, [dataset.artifacts, typeFilter, searchQuery, artifactSearchMap]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredArtifacts.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const startIdx = (safePage - 1) * PAGE_SIZE;
+  const pagedArtifacts = filteredArtifacts.slice(startIdx, startIdx + PAGE_SIZE);
+  const goToPage = (next: number) => {
+    const clamped = Math.max(1, Math.min(totalPages, next));
+    setPage(clamped);
+    scrollRef.current?.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  const paginationBar = totalPages > 1 && (
+    <div
+      role="navigation"
+      aria-label="Artifact pagination"
+      style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        gap: 12,
+        maxWidth: 1220,
+        margin: '24px auto 8px',
+        padding: '10px 16px',
+        background: 'var(--bg-stone)',
+        border: '1px solid var(--border-hairline)',
+        borderRadius: 999,
+        fontSize: 13,
+        color: 'var(--ink-secondary)',
+      }}
+    >
+      <span className="tabular-nums">
+        Showing {(startIdx + 1).toLocaleString()}-
+        {Math.min(startIdx + PAGE_SIZE, filteredArtifacts.length).toLocaleString()} of{' '}
+        {filteredArtifacts.length.toLocaleString()}
+      </span>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        <button
+          type="button"
+          className="btn-stone"
+          disabled={safePage <= 1}
+          onClick={() => goToPage(safePage - 1)}
+          style={{
+            padding: '5px 12px',
+            fontSize: 12.5,
+            opacity: safePage <= 1 ? 0.45 : 1,
+            cursor: safePage <= 1 ? 'default' : 'pointer',
+          }}
+        >
+          Previous
+        </button>
+        <span className="tabular-nums" style={{ fontWeight: 500, color: 'var(--ink-primary)' }}>
+          Page {safePage} of {totalPages}
+        </span>
+        <button
+          type="button"
+          className="btn-stone"
+          disabled={safePage >= totalPages}
+          onClick={() => goToPage(safePage + 1)}
+          style={{
+            padding: '5px 12px',
+            fontSize: 12.5,
+            opacity: safePage >= totalPages ? 0.45 : 1,
+            cursor: safePage >= totalPages ? 'default' : 'pointer',
+          }}
+        >
+          Next
+        </button>
+      </div>
+    </div>
+  );
 
   const colMinWidth = Math.round(215 * (galleryZoomPct / 100));
   const maxImgHeight = Math.round(265 * (galleryZoomPct / 100));
@@ -131,8 +210,9 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
     <>
       <div className="scrollable-edge-fade-top" aria-hidden="true" />
       <div className="scrollable-edge-fade-bottom" aria-hidden="true" />
-      <div className="scrollable-view">
+      <div className="scrollable-view" ref={scrollRef}>
       {subMode === 'gallery' ? (
+        <>
         <div
           className="artifacts-gallery-grid"
           style={{
@@ -142,7 +222,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
             )}px, 1fr))`,
           }}
         >
-          {filteredArtifacts.map((art) => (
+          {pagedArtifacts.map((art) => (
             <button
               key={art.id}
               type="button"
@@ -181,6 +261,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
             </button>
           ))}
         </div>
+        {paginationBar}
+        </>
       ) : (
         <div style={{ maxWidth: 1220, margin: '0 auto' }}>
           <div
@@ -244,8 +326,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
                 </tr>
               </thead>
               <tbody>
-                {filteredArtifacts.map((art, i) => {
-                  const numStr = String(art.number || i + 1).padStart(3, '0');
+                {pagedArtifacts.map((art, i) => {
+                  const numStr = String(art.number || startIdx + i + 1).padStart(3, '0');
                   const linkedPeople = (art.personIds || [])
                     .map((pid) => peopleById.get(pid))
                     .filter((p): p is Person => Boolean(p));
@@ -374,6 +456,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
               </tbody>
             </table>
           </div>
+          {paginationBar}
         </div>
       )}
       </div>

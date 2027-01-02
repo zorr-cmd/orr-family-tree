@@ -214,7 +214,14 @@ export const PersonDrawer: React.FC<PersonDrawerProps> = ({
             }}
           >
             {roleLabel}
-            {formatLifespan(rel) ? ` · ${formatLifespan(rel)}` : ''}
+            {formatLifespan(rel) ? (
+              <>
+                {' · '}
+                <span style={{ whiteSpace: 'nowrap' }}>{formatLifespan(rel)}</span>
+              </>
+            ) : (
+              ''
+            )}
           </div>
         </div>
       </div>
@@ -274,7 +281,14 @@ export const PersonDrawer: React.FC<PersonDrawerProps> = ({
             <h2 className="person-drawer-title">{person.displayName}</h2>
             <p className="person-drawer-subtitle">
               {relationship}
-              {lifespan ? ` · ${lifespan}` : ''}
+              {lifespan ? (
+                <>
+                  {' · '}
+                  <span style={{ whiteSpace: 'nowrap' }}>{lifespan}</span>
+                </>
+              ) : (
+                ''
+              )}
             </p>
           </div>
         </div>
