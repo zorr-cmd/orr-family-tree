@@ -106,8 +106,10 @@ export function formatLifespan(person: Person): string {
   }
   const bYear = extractYear(person.birthDate, person.birthYear);
   const dYear = extractYear(person.deathDate, person.deathYear);
-  const bPrefix = person.birthDate?.toLowerCase().includes('c.') ? 'c. ' : '';
-  const dPrefix = person.deathDate?.toLowerCase().includes('c.') ? 'c. ' : '';
+  const bLow = person.birthDate?.toLowerCase() ?? '';
+  const dLow = person.deathDate?.toLowerCase() ?? '';
+  const bPrefix = bLow.startsWith('bef') ? 'bef. ' : bLow.includes('c.') ? 'c. ' : '';
+  const dPrefix = dLow.startsWith('aft') ? 'aft. ' : dLow.includes('c.') ? 'c. ' : '';
 
   if (person.living) {
     return bYear ? `Born ${bPrefix}${bYear}` : 'Living';
