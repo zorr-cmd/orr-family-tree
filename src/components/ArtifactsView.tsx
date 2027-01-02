@@ -90,7 +90,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
     scrollRef.current?.scrollTo({ top: 0, behavior: 'auto' });
   };
 
-  const paginationBar = totalPages > 1 && (
+  const renderPaginationBar = (compact = false) =>
+    totalPages > 1 ? (
     <div
       role="navigation"
       aria-label="Artifact pagination"
@@ -101,12 +102,12 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
         justifyContent: 'space-between',
         gap: 12,
         maxWidth: 1220,
-        margin: '24px auto 8px',
-        padding: '10px 16px',
+        margin: compact ? '0 auto 14px' : '24px auto 8px',
+        padding: compact ? '6px 14px' : '10px 16px',
         background: 'var(--bg-stone)',
         border: '1px solid var(--border-hairline)',
         borderRadius: 999,
-        fontSize: 13,
+        fontSize: compact ? 12.5 : 13,
         color: 'var(--ink-secondary)',
       }}
     >
@@ -122,8 +123,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
           disabled={safePage <= 1}
           onClick={() => goToPage(safePage - 1)}
           style={{
-            padding: '5px 12px',
-            fontSize: 12.5,
+            padding: compact ? '3px 10px' : '5px 12px',
+            fontSize: compact ? 12 : 12.5,
             opacity: safePage <= 1 ? 0.45 : 1,
             cursor: safePage <= 1 ? 'default' : 'pointer',
           }}
@@ -139,8 +140,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
           disabled={safePage >= totalPages}
           onClick={() => goToPage(safePage + 1)}
           style={{
-            padding: '5px 12px',
-            fontSize: 12.5,
+            padding: compact ? '3px 10px' : '5px 12px',
+            fontSize: compact ? 12 : 12.5,
             opacity: safePage >= totalPages ? 0.45 : 1,
             cursor: safePage >= totalPages ? 'default' : 'pointer',
           }}
@@ -149,7 +150,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
         </button>
       </div>
     </div>
-  );
+    ) : null;
 
   const colMinWidth = Math.round(215 * (galleryZoomPct / 100));
   const maxImgHeight = Math.round(265 * (galleryZoomPct / 100));
@@ -213,6 +214,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
       <div className="scrollable-view" ref={scrollRef}>
       {subMode === 'gallery' ? (
         <>
+        {renderPaginationBar(true)}
         <div
           className="artifacts-gallery-grid"
           style={{
@@ -261,7 +263,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
             </button>
           ))}
         </div>
-        {paginationBar}
+        {renderPaginationBar(false)}
         </>
       ) : (
         <div style={{ maxWidth: 1220, margin: '0 auto' }}>
@@ -311,6 +313,8 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
               />
             </div>
           </div>
+
+          {renderPaginationBar(true)}
 
           <div className="archival-index-table-wrap">
             <table className="archival-table">
@@ -456,7 +460,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
               </tbody>
             </table>
           </div>
-          {paginationBar}
+          {renderPaginationBar(false)}
         </div>
       )}
       </div>
