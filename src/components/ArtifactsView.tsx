@@ -283,7 +283,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
                 color: 'var(--ink-primary)',
               }}
             >
-              Archival Document Register ({filteredArtifacts.length})
+              Archival Document Register ({filteredArtifacts.length.toLocaleString()})
             </div>
             <div
               style={{
