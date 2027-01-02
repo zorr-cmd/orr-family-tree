@@ -170,7 +170,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
                     fontVariantNumeric: 'tabular-nums',
                   }}
                 >
-                  {art.dateLabel}
+                  {art.dateLabel || (art.year != null ? String(art.year) : '')}
                   {art.pinpoints?.length
                     ? ` · ${art.pinpoints.length} ${
                         art.pinpoints.length === 1 ? 'pinpoint' : 'pinpoints'
@@ -286,7 +286,7 @@ export const ArtifactsView: React.FC<ArtifactsViewProps> = ({
                         className="tabular-nums"
                         style={{ color: 'var(--ink-secondary)' }}
                       >
-                        {art.dateLabel}
+                        {art.dateLabel || (art.year != null ? String(art.year) : '')}
                       </td>
                       <td>
                         <div

@@ -72,10 +72,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           kind: 'artifact',
           id: a.id,
           title: a.title,
-          subtitle: `${a.dateLabel} · ${a.citation}`,
+          subtitle: `${a.dateLabel || (a.year != null ? String(a.year) : '')} · ${a.citation}`,
           categoryLabel: 'Artifact',
         },
-        haystack: `${a.title} ${a.dateLabel} ${a.placeLabel || ''} ${
+        haystack: `${a.title} ${a.dateLabel || (a.year != null ? String(a.year) : '')} ${a.placeLabel || ''} ${
           a.citation
         }`.toLowerCase(),
       });
@@ -116,10 +116,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           kind: 'event',
           id: ev.personId,
           title: ev.title,
-          subtitle: `${ev.dateLabel}${ev.placeLabel ? ` · ${ev.placeLabel}` : ''}`,
+          subtitle: `${ev.dateLabel || (ev.year != null ? String(ev.year) : '')}${ev.placeLabel ? ` · ${ev.placeLabel}` : ''}`,
           categoryLabel: 'Event',
         },
-        haystack: `${ev.title} ${ev.dateLabel} ${ev.placeLabel || ''} ${
+        haystack: `${ev.title} ${ev.dateLabel || (ev.year != null ? String(ev.year) : '')} ${ev.placeLabel || ''} ${
           ev.description || ''
         }`.toLowerCase(),
       });

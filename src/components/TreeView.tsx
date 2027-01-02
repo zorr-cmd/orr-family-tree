@@ -728,7 +728,7 @@ export const TreeView: React.FC<TreeViewProps> = ({
                         : maxRadialChars
                     );
 
-                const spanLabel = formatLifespan(w.person);
+                const spanLabel = formatLifespan(w.person, true);
 
                 return (
                   <g

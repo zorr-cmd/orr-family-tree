@@ -375,7 +375,7 @@ export const ForensicLightbox: React.FC<ForensicLightboxProps> = ({
             <div className="lightbox-caption-center">
               <h2 className="lightbox-serif-title">{artifact.title}</h2>
               <p className="lightbox-citation-line">
-                {artifact.dateLabel}
+                {artifact.dateLabel || (artifact.year != null ? String(artifact.year) : '')}
                 {artifact.placeLabel ? ` · ${artifact.placeLabel}` : ''}
                 {artifact.citation ? ` · ${artifact.citation}` : ''}
               </p>
@@ -456,7 +456,7 @@ export const ForensicLightbox: React.FC<ForensicLightboxProps> = ({
                   .filter((a) => a.id !== artifact.id)
                   .map((a) => (
                     <option key={a.id} value={a.id}>
-                      Compare: {a.title} ({a.dateLabel})
+                      Compare: {a.title} ({a.dateLabel || (a.year != null ? String(a.year) : '')})
                     </option>
                   ))}
               </select>
@@ -533,7 +533,7 @@ export const ForensicLightbox: React.FC<ForensicLightboxProps> = ({
                   {compareArtifact.title}
                 </h3>
                 <p className="lightbox-citation-line">
-                  {compareArtifact.dateLabel} · {compareArtifact.citation}
+                  {compareArtifact.dateLabel || (compareArtifact.year != null ? String(compareArtifact.year) : '')} · {compareArtifact.citation}
                 </p>
               </div>
               <div className="dark-zoom-pill">
@@ -633,7 +633,7 @@ export const ForensicLightbox: React.FC<ForensicLightboxProps> = ({
               <>
                 <div>
                   <div style={{ fontSize: 12, color: '#9E9A91', marginBottom: 4 }}>
-                    {artifact.type.replace('-', ' ')} · {artifact.dateLabel}
+                    {artifact.type.replace('-', ' ')} · {artifact.dateLabel || (artifact.year != null ? String(artifact.year) : '')}
                   </div>
                   <h3
                     style={{

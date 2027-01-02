@@ -1000,7 +1000,7 @@ export const PlacesView: React.FC<PlacesViewProps> = ({
                                   color: 'var(--ink-primary)',
                                 }}
                               >
-                                {ev.dateLabel} · {renderInlineMarkdown(ev.title)}
+                                {ev.dateLabel || (ev.year != null ? String(ev.year) : '')} · {renderInlineMarkdown(ev.title)}
                               </div>
                               {ev.placeLabel && (
                                 <div

@@ -649,7 +649,7 @@ export const PersonDrawer: React.FC<PersonDrawerProps> = ({
                                   fontVariantNumeric: 'tabular-nums',
                                 }}
                               >
-                                {ev.dateLabel}
+                                {ev.dateLabel || (ev.year != null ? String(ev.year) : '')}
                                 {ev.placeLabel ? (
                                   <>
                                     {' · '}

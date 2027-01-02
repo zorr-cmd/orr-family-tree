@@ -422,7 +422,7 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
                       paddingTop: 2,
                     }}
                   >
-                    {ev.dateLabel}
+                    {ev.dateLabel || (ev.year != null ? String(ev.year) : '')}
                   </div>
 
                   <div>

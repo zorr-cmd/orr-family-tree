@@ -99,29 +99,57 @@ export function extractYear(dateStr?: string, fallbackYear?: number): number | u
   return match ? Number(match[1]) : undefined;
 }
 
-export function formatLifespan(person: Person): string {
+function formatBound(
+  dateStr: string | undefined,
+  fallbackYr: number | undefined,
+  compact: boolean
+): string {
+  const s = (dateStr || '').trim().toLowerCase();
+  if (s.startsWith('bet')) {
+    const yrs = s.match(/\b(1[4-9]\d{2}|20[0-2]\d)\b/g);
+    if (yrs && yrs.length >= 2) {
+      const y1 = Number(yrs[0]);
+      const y2 = Number(yrs[1]);
+      if (compact) {
+        return Math.floor(y1 / 100) === Math.floor(y2 / 100)
+          ? `${y1}-${String(y2).slice(-2)}?`
+          : `${y1}-${y2}?`;
+      }
+      return `bet. ${y1}-${y2}`;
+    }
+  }
+  const yr = extractYear(dateStr, fallbackYr);
+  if (yr === undefined) return '';
+  let prefix = '';
+  if (s.startsWith('bef')) {
+    prefix = 'bef. ';
+  } else if (s.startsWith('aft') || s.startsWith('after')) {
+    prefix = 'aft. ';
+  } else if (s.includes('c.') || s.startsWith('abt') || s.startsWith('about')) {
+    prefix = 'c. ';
+  }
+  return `${prefix}${yr}`;
+}
+
+export function formatLifespan(person: Person, compact = false): string {
   if ((person.confidence === 'gap' || person.living === null) &&
       !person.birthYear && !person.deathYear && !person.birthDate && !person.deathDate) {
     return 'Dates unknown';
   }
-  const bYear = extractYear(person.birthDate, person.birthYear);
-  const dYear = extractYear(person.deathDate, person.deathYear);
-  const bLow = person.birthDate?.toLowerCase() ?? '';
-  const dLow = person.deathDate?.toLowerCase() ?? '';
-  const bPrefix = bLow.startsWith('bef') ? 'bef. ' : bLow.includes('c.') ? 'c. ' : '';
-  const dPrefix = dLow.startsWith('aft') ? 'aft. ' : dLow.includes('c.') ? 'c. ' : '';
+  const bStr = formatBound(person.birthDate, person.birthYear, compact);
+  const dStr = formatBound(person.deathDate, person.deathYear, compact);
 
   if (person.living) {
-    return bYear ? `Born ${bPrefix}${bYear}` : 'Living';
+    return bStr ? `Born ${bStr}` : 'Living';
   }
-  if (bYear && dYear) {
-    return `${bPrefix}${bYear} - ${dPrefix}${dYear}`;
+  if (bStr && dStr) {
+    return `${bStr} - ${dStr}`;
   }
-  if (bYear) {
-    return `Born ${bPrefix}${bYear}`;
+  if (bStr) {
+    return `Born ${bStr}`;
   }
-  if (dYear) {
-    return `Died ${dPrefix}${dYear}`;
+  if (dStr) {
+    return `Died ${dStr}`;
   }
   return '';
 }
