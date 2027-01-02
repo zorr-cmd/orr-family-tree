@@ -110,6 +110,7 @@ function formatBound(
     if (yrs && yrs.length >= 2) {
       const y1 = Number(yrs[0]);
       const y2 = Number(yrs[1]);
+      if (y1 === y2) return String(y1);
       if (compact) {
         return Math.floor(y1 / 100) === Math.floor(y2 / 100)
           ? `${y1}-${String(y2).slice(-2)}?`
